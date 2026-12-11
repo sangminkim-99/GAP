@@ -1,6 +1,6 @@
 # Experiment status
 
-Snapshot: 2026-12-11T19:38:28.169560+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T19:41:37.516712+09:00 (Asia/Seoul).
 
 Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
 
@@ -29,10 +29,14 @@ Supported-demo counts and usable action-target frame counts per phase are includ
 
 | Job | State | Last logged epoch | Evaluated episodes | Success |
 |---|---|---:|---:|---:|
-| can_budget_100_100_100_100_seed0 | running | 18 | 0 | pending |
-| can_budget_10_100_10_100_seed0 | running | 16 | 0 | pending |
-| square_budget_100_100_100_100_seed0 | running | 17 | 0 | pending |
-| square_budget_10_100_10_100_seed0 | running | 17 | 0 | pending |
+| can_budget_100_100_100_100_seed0 | running | 21 | 0 | pending |
+| can_budget_10_100_10_100_seed0 | running | 20 | 0 | pending |
+| can_budget_10_10_100_10_seed0 | queued | pending | 0 | pending |
+| can_budget_10_10_10_10_seed0 | queued | pending | 0 | pending |
+| square_budget_100_100_100_100_seed0 | running | 21 | 0 | pending |
+| square_budget_10_100_10_100_seed0 | running | 21 | 0 | pending |
+| square_budget_10_10_100_10_seed0 | queued | pending | 0 | pending |
+| square_budget_10_10_10_10_seed0 | queued | pending | 0 | pending |
 
 Success is reported only after the planned evaluation is complete. A logged epoch may still be checkpointing. Retained frames and admissible windows are different budgets; these conditions are not frame-matched.
 

@@ -1,5 +1,6 @@
 """Sequential training queue for one GPU; evaluations use a different process/GPU."""
 import argparse
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -12,6 +13,11 @@ if __name__ == "__main__":
     ap.add_argument("--resume-first", action="store_true")
     args = ap.parse_args()
     out = Path("results/jobs"); out.mkdir(parents=True, exist_ok=True)
+    for budget in args.budgets:
+        name = f"{args.task}_budget_{budget}_seed0"
+        status = out / f"{name}.json"
+        if not status.exists():
+            status.write_text(json.dumps({"state": "queued", "gpu": args.gpu, "task": args.task, "budget": budget}, indent=2))
     for i, budget in enumerate(args.budgets):
         name = f"{args.task}_budget_{budget}_seed0"
         command = [sys.executable, "-u", "-m", "scripts.run_job", "--gpu", str(args.gpu),

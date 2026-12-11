@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/data2/sangminkim/robotics/GAP/runs/can/can_budget_100_100_100_100_seed0/20261211193029/last_bak.pth",
+  "completed_rollouts": 1,
+  "planned_rollouts": 1,
+  "episodes": [
+    {
+      "seed": 100000,
+      "initial_state_sha256": "0c423ba756e22b4ec066367a7e7c4ee1e975bfcceb5e930c282575f79e95d06b",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    }
+  ],
+  "success_rate": 0.0,
+  "complete": true
+}

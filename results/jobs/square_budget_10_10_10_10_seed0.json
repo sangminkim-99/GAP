@@ -1,0 +1,6 @@
+{
+  "state": "queued",
+  "gpu": 3,
+  "task": "square",
+  "budget": "10_10_10_10"
+}

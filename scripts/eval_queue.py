@@ -26,7 +26,7 @@ if __name__ == "__main__":
             if not status.exists(): continue
             try: state = json.loads(status.read_text())
             except json.JSONDecodeError: continue
-            if state["state"] == "failed" and status.with_suffix(".queue_failed").exists():
+            if state["state"] == "failed" and (status.with_suffix(".queue_failed").exists() or time.time() - status.stat().st_mtime > 60):
                 print(f"Training failed: {name}; evaluation skipped", flush=True)
                 pending.remove((task, name)); continue
             if state["state"] != "completed": continue
