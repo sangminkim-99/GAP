@@ -5,54 +5,28 @@
     "uncut": true
   },
   {
-    "name": "square_reach20",
-    "budget": [
-      20,
-      200,
-      200,
-      200
-    ],
-    "windows": 19191,
-    "official_unfiltered_windows": 28754,
-    "supported_demos": {
-      "reach": 20,
-      "grasp": 200,
-      "transport": 200,
-      "place": 200
-    },
-    "usable_frames": {
-      "reach": 1075,
-      "grasp": 5803,
-      "transport": 1982,
-      "place": 11911
-    },
-    "normalizer_frames": 20771,
-    "normalization": "official formulas fitted on admitted frames only",
-    "padding": "official episode-end padding; never pad a phase boundary"
-  },
-  {
-    "name": "square_grasp20",
+    "name": "square_place20",
     "budget": [
       200,
-      20,
       200,
-      200
+      200,
+      20
     ],
-    "windows": 20805,
+    "windows": 16706,
     "official_unfiltered_windows": 28754,
     "supported_demos": {
       "reach": 200,
-      "grasp": 20,
+      "grasp": 200,
       "transport": 200,
-      "place": 200
+      "place": 20
     },
     "usable_frames": {
       "reach": 10458,
-      "grasp": 554,
+      "grasp": 5803,
       "transport": 1982,
-      "place": 11911
+      "place": 1123
     },
-    "normalizer_frames": 24905,
+    "normalizer_frames": 19366,
     "normalization": "official formulas fitted on admitted frames only",
     "padding": "official episode-end padding; never pad a phase boundary"
   },
@@ -83,15 +57,358 @@
     "padding": "official episode-end padding; never pad a phase boundary"
   },
   {
-    "name": "square_place20",
+    "name": "square_grasp20",
+    "budget": [
+      200,
+      20,
+      200,
+      200
+    ],
+    "windows": 20805,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 10458,
+      "grasp": 554,
+      "transport": 1982,
+      "place": 11911
+    },
+    "normalizer_frames": 24905,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_reach20",
+    "budget": [
+      20,
+      200,
+      200,
+      200
+    ],
+    "windows": 19191,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 5803,
+      "transport": 1982,
+      "place": 11911
+    },
+    "normalizer_frames": 20771,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_200_200_20_20",
+    "budget": [
+      200,
+      200,
+      20,
+      20
+    ],
+    "windows": 14917,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 200,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 10458,
+      "grasp": 5803,
+      "transport": 193,
+      "place": 1123
+    },
+    "normalizer_frames": 17577,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_200_20_200_20",
+    "budget": [
+      200,
+      20,
+      200,
+      20
+    ],
+    "windows": 9790,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 39,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 10458,
+      "grasp": 554,
+      "transport": 600,
+      "place": 1123
+    },
+    "normalizer_frames": 12735,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_200_20_20_200",
+    "budget": [
+      200,
+      20,
+      20,
+      200
+    ],
+    "windows": 19016,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 10458,
+      "grasp": 554,
+      "transport": 193,
+      "place": 11911
+    },
+    "normalizer_frames": 23116,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_200_200_20",
+    "budget": [
+      20,
+      200,
+      200,
+      20
+    ],
+    "windows": 7143,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 200,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 5803,
+      "transport": 1982,
+      "place": 1123
+    },
+    "normalizer_frames": 9983,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_200_20_200",
+    "budget": [
+      20,
+      200,
+      20,
+      200
+    ],
+    "windows": 14702,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 5803,
+      "transport": 193,
+      "place": 11911
+    },
+    "normalizer_frames": 18982,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_20_200_200",
+    "budget": [
+      20,
+      20,
+      200,
+      200
+    ],
+    "windows": 13942,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 554,
+      "transport": 1982,
+      "place": 11911
+    },
+    "normalizer_frames": 15522,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_200_20_20_20",
+    "budget": [
+      200,
+      20,
+      20,
+      20
+    ],
+    "windows": 9668,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 10458,
+      "grasp": 554,
+      "transport": 193,
+      "place": 1123
+    },
+    "normalizer_frames": 12328,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_200_20_20",
+    "budget": [
+      20,
+      200,
+      20,
+      20
+    ],
+    "windows": 5354,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 5803,
+      "transport": 193,
+      "place": 1123
+    },
+    "normalizer_frames": 8194,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_20_200_20",
+    "budget": [
+      20,
+      20,
+      200,
+      20
+    ],
+    "windows": 2927,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 39,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 554,
+      "transport": 600,
+      "place": 1123
+    },
+    "normalizer_frames": 3352,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_20_20_200",
+    "budget": [
+      20,
+      20,
+      20,
+      200
+    ],
+    "windows": 12153,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 554,
+      "transport": 193,
+      "place": 11911
+    },
+    "normalizer_frames": 13733,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "square_budget_20_20_20_20",
+    "budget": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "windows": 2805,
+    "official_unfiltered_windows": 28754,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 1075,
+      "grasp": 554,
+      "transport": 193,
+      "place": 1123
+    },
+    "normalizer_frames": 2945,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_full200",
+    "windows": 21807,
+    "uncut": true
+  },
+  {
+    "name": "can_place20",
     "budget": [
       200,
       200,
       200,
       20
     ],
-    "windows": 16706,
-    "official_unfiltered_windows": 28754,
+    "windows": 17097,
+    "official_unfiltered_windows": 21807,
     "supported_demos": {
       "reach": 200,
       "grasp": 200,
@@ -99,12 +416,376 @@
       "place": 20
     },
     "usable_frames": {
-      "reach": 10458,
-      "grasp": 5803,
-      "transport": 1982,
-      "place": 1123
+      "reach": 9006,
+      "grasp": 4825,
+      "transport": 5550,
+      "place": 376
     },
-    "normalizer_frames": 19366,
+    "normalizer_frames": 19757,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_transport20",
+    "budget": [
+      200,
+      200,
+      20,
+      200
+    ],
+    "windows": 14091,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 200,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 4825,
+      "transport": 534,
+      "place": 3826
+    },
+    "normalizer_frames": 18191,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_grasp20",
+    "budget": [
+      200,
+      20,
+      200,
+      200
+    ],
+    "windows": 14748,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 466,
+      "transport": 5550,
+      "place": 3826
+    },
+    "normalizer_frames": 18848,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_reach20",
+    "budget": [
+      20,
+      200,
+      200,
+      200
+    ],
+    "windows": 13526,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 4825,
+      "transport": 5550,
+      "place": 3826
+    },
+    "normalizer_frames": 15106,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_200_200_20_20",
+    "budget": [
+      200,
+      200,
+      20,
+      20
+    ],
+    "windows": 12081,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 200,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 4825,
+      "transport": 534,
+      "place": 376
+    },
+    "normalizer_frames": 14741,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_200_20_200_20",
+    "budget": [
+      200,
+      20,
+      200,
+      20
+    ],
+    "windows": 10038,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 198,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 466,
+      "transport": 5520,
+      "place": 376
+    },
+    "normalizer_frames": 15368,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_200_20_20_200",
+    "budget": [
+      200,
+      20,
+      20,
+      200
+    ],
+    "windows": 9732,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 466,
+      "transport": 534,
+      "place": 3826
+    },
+    "normalizer_frames": 13832,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_200_200_20",
+    "budget": [
+      20,
+      200,
+      200,
+      20
+    ],
+    "windows": 8816,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 200,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 4825,
+      "transport": 5550,
+      "place": 376
+    },
+    "normalizer_frames": 11656,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_200_20_200",
+    "budget": [
+      20,
+      200,
+      20,
+      200
+    ],
+    "windows": 5810,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 4825,
+      "transport": 534,
+      "place": 3826
+    },
+    "normalizer_frames": 10090,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_20_200_200",
+    "budget": [
+      20,
+      20,
+      200,
+      200
+    ],
+    "windows": 9167,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 200,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 466,
+      "transport": 5550,
+      "place": 3826
+    },
+    "normalizer_frames": 10747,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_200_20_20_20",
+    "budget": [
+      200,
+      20,
+      20,
+      20
+    ],
+    "windows": 7722,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 200,
+      "grasp": 20,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 9006,
+      "grasp": 466,
+      "transport": 534,
+      "place": 376
+    },
+    "normalizer_frames": 10382,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_200_20_20",
+    "budget": [
+      20,
+      200,
+      20,
+      20
+    ],
+    "windows": 3800,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 200,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 4825,
+      "transport": 534,
+      "place": 376
+    },
+    "normalizer_frames": 6640,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_20_200_20",
+    "budget": [
+      20,
+      20,
+      200,
+      20
+    ],
+    "windows": 4457,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 198,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 466,
+      "transport": 5520,
+      "place": 376
+    },
+    "normalizer_frames": 7267,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_20_20_200",
+    "budget": [
+      20,
+      20,
+      20,
+      200
+    ],
+    "windows": 4151,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 20,
+      "place": 200
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 466,
+      "transport": 534,
+      "place": 3826
+    },
+    "normalizer_frames": 5731,
+    "normalization": "official formulas fitted on admitted frames only",
+    "padding": "official episode-end padding; never pad a phase boundary"
+  },
+  {
+    "name": "can_budget_20_20_20_20",
+    "budget": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "windows": 2141,
+    "official_unfiltered_windows": 21807,
+    "supported_demos": {
+      "reach": 20,
+      "grasp": 20,
+      "transport": 20,
+      "place": 20
+    },
+    "usable_frames": {
+      "reach": 905,
+      "grasp": 466,
+      "transport": 534,
+      "place": 376
+    },
+    "normalizer_frames": 2281,
     "normalization": "official formulas fitted on admitted frames only",
     "padding": "official episode-end padding; never pad a phase boundary"
   }

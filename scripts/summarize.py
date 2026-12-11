@@ -23,7 +23,14 @@ def main():
                       + (f"Measured success: {score:.1%}. " if score is not None else "Measured success pending. ")
                       + "[Provenance and status](official_baseline.json). Published checkpoint selection score 1.000 is separate from this evaluation.", ""]
     official_rows = []
-    for path in sorted(result_dir.glob('official500_jobs/*.json')):
+    official_runs = []
+    validation_path = result_dir / 'official500_validation.json'
+    validation = {item['name']: item for item in json.loads(validation_path.read_text())} if validation_path.exists() else {}
+    plan_path = result_dir / 'official500_plan.json'
+    official_plan = json.loads(plan_path.read_text()) if plan_path.exists() else []
+    expected = {j['name']: j.get('expected_updates', 56500) for j in official_plan}
+    paths = [result_dir / 'official500_jobs' / (j['name'] + '.json') for j in official_plan] if official_plan else sorted(result_dir.glob('official500_jobs/*.json'))
+    for path in paths:
         if path.name.endswith('.windows.json'):
             continue
         state = json.loads(path.read_text())
@@ -40,13 +47,18 @@ def main():
                     updates = int(record['global_step']) + 1
                     break
         score = state.get('metrics', {}).get('test/mean_score')
-        official_rows.append(f"| {state['name']} | {tuple(state['budget'])} | {state['state']} | {updates}/56500 | {state['evaluation_state']} | {score:.1%} |" if score is not None else
-                             f"| {state['name']} | {tuple(state['budget'])} | {state['state']} | {updates}/56500 | {state['evaluation_state']} | pending |")
+        target = expected.get(state['name'], 56500)
+        audit = validation.get(state['name'], {})
+        counts = audit.get('supported_demos', dict.fromkeys(['reach', 'grasp', 'transport', 'place'], 200) if audit.get('uncut') else {})
+        effective = tuple(counts[p] for p in ['reach', 'grasp', 'transport', 'place']) if counts else None
+        official_runs.append(dict(state, current_updates=updates, expected_updates=target, effective_phase_demos=effective))
+        official_rows.append(f"| {state['name']} | {tuple(state['budget'])} | {effective} | {state['state']} | {updates}/{target} | {state['evaluation_state']} | {score:.1%} |" if score is not None else
+                             f"| {state['name']} | {tuple(state['budget'])} | {effective} | {state['state']} | {updates}/{target} | {state['evaluation_state']} | pending |")
     if official_rows:
-        lines[4:4] = ['## Active official Square study', '',
-                      'Full200 uses the unmodified official dataset loader on all 200 intact episodes. Only the four reduced conditions filter phase windows. Every condition uses 500 epochs, 113 updates per epoch, batch 256, absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.', '',
-                      '| Condition | Budget (reach, grasp, transport, place) | Training | Updates | Evaluation | Success |',
-                      '|---|---|---|---:|---|---:|'] + official_rows + ['']
+        lines[4:4] = ['## Active official Square / Can factorial study', '',
+                      'Full200 uses the unmodified official dataset loader on all 200 intact episodes. Each task has all 16 combinations of phase budgets 200/20. Reduced conditions filter phase windows. Every condition uses 500 epochs and batch 256; Square has 56,500 updates and Can has 43,000, matched within each task. Can starts after all Square training jobs finish. Models use absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.', '',
+                      '| Condition | Nominal budget (reach, grasp, transport, place) | Effective demos | Training | Updates | Evaluation | Success |',
+                      '|---|---|---|---|---:|---|---:|'] + official_rows + ['']
     for p in sorted(Path("data").glob("*/manifests/budget_*.json")):
         m = json.loads(p.read_text()); task = p.parts[1]
         frames = sum(m["selected_frames"].values())
@@ -84,7 +96,7 @@ def main():
                   "Active checkpoints now use private NVMe scratch; resume snapshots are saved at epoch 1, every 10 epochs, and the final epoch. Named checkpoint schedules remain unchanged. Final models/configs are copied to persistent `artifacts/checkpoints/` before job completion. Original disk-backed runs are retained.", "",
                   "See `performance_profile.json` for TensorBoard-derived before/after epoch wall times and `gpu_profile.json` for the sampled GPU utilization. Storage migration resumed saved optimizer/scheduler/EMA state; continuation is not bit-exact because upstream omits full RNG state.", ""]
     (result_dir / "STATUS.md").write_text("\n".join(lines))
-    (result_dir / "summary.json").write_text(json.dumps(dict(allocations=allocations, runs=runs), indent=2) + "\n")
+    (result_dir / "summary.json").write_text(json.dumps(dict(allocations=allocations, runs=runs, official_runs=official_runs), indent=2) + "\n")
     print(result_dir / "STATUS.md")
 
 

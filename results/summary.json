@@ -3594,5 +3594,1098 @@
       "last_epoch": null,
       "evaluation": null
     }
+  ],
+  "official_runs": [
+    {
+      "state": "running",
+      "evaluation_state": "queued",
+      "name": "square_full200",
+      "budget": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_full200.yaml",
+      "out": "/tmp/gap-1009/official500/square_full200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_full200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_full200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_full200.json",
+      "gpu": 0,
+      "started": "2026-12-11T11:54:19.195095+00:00",
+      "current_updates": 23229,
+      "expected_updates": 56500,
+      "effective_phase_demos": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_place20",
+      "budget": [
+        200,
+        200,
+        200,
+        20
+      ],
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_place20.yaml",
+      "out": "/tmp/gap-1009/official500/square_place20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_place20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_place20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_place20.json",
+      "current_updates": 0,
+      "expected_updates": 56500,
+      "effective_phase_demos": [
+        200,
+        200,
+        200,
+        20
+      ]
+    },
+    {
+      "state": "running",
+      "evaluation_state": "queued",
+      "name": "square_transport20",
+      "budget": [
+        200,
+        200,
+        20,
+        200
+      ],
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_transport20.yaml",
+      "out": "/tmp/gap-1009/official500/square_transport20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_transport20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_transport20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_transport20.json",
+      "gpu": 2,
+      "started": "2026-12-11T11:54:19.196695+00:00",
+      "current_updates": 22976,
+      "expected_updates": 56500,
+      "effective_phase_demos": [
+        200,
+        200,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "running",
+      "evaluation_state": "queued",
+      "name": "square_grasp20",
+      "budget": [
+        200,
+        20,
+        200,
+        200
+      ],
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_grasp20.yaml",
+      "out": "/tmp/gap-1009/official500/square_grasp20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_grasp20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_grasp20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_grasp20.json",
+      "gpu": 1,
+      "started": "2026-12-11T11:54:19.196436+00:00",
+      "current_updates": 23126,
+      "expected_updates": 56500,
+      "effective_phase_demos": [
+        200,
+        20,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "running",
+      "evaluation_state": "queued",
+      "name": "square_reach20",
+      "budget": [
+        20,
+        200,
+        200,
+        200
+      ],
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_reach20.yaml",
+      "out": "/tmp/gap-1009/official500/square_reach20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_reach20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_reach20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_reach20.json",
+      "gpu": 3,
+      "started": "2026-12-11T11:54:19.196121+00:00",
+      "current_updates": 23404,
+      "expected_updates": 56500,
+      "effective_phase_demos": [
+        20,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_200_200_20_20",
+      "task": "square",
+      "budget": [
+        200,
+        200,
+        20,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_200_200_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_200_200_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_200_200_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_200_200_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_200_200_20_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        200,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_200_20_200_20",
+      "task": "square",
+      "budget": [
+        200,
+        20,
+        200,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_200_20_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_200_20_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_200_20_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_200_20_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_200_20_200_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        39,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_200_20_20_200",
+      "task": "square",
+      "budget": [
+        200,
+        20,
+        20,
+        200
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_200_20_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_200_20_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_200_20_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_200_20_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_200_20_20_200.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_200_200_20",
+      "task": "square",
+      "budget": [
+        20,
+        200,
+        200,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_200_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_200_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_200_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_200_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_200_200_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        200,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_200_20_200",
+      "task": "square",
+      "budget": [
+        20,
+        200,
+        20,
+        200
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_200_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_200_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_200_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_200_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_200_20_200.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_20_200_200",
+      "task": "square",
+      "budget": [
+        20,
+        20,
+        200,
+        200
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_20_200_200.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_20_200_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_20_200_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_20_200_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_20_200_200.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_200_20_20_20",
+      "task": "square",
+      "budget": [
+        200,
+        20,
+        20,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_200_20_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_200_20_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_200_20_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_200_20_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_200_20_20_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_200_20_20",
+      "task": "square",
+      "budget": [
+        20,
+        200,
+        20,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_200_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_200_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_200_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_200_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_200_20_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_20_200_20",
+      "task": "square",
+      "budget": [
+        20,
+        20,
+        200,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_20_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_20_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_20_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_20_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_20_200_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        39,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_20_20_200",
+      "task": "square",
+      "budget": [
+        20,
+        20,
+        20,
+        200
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_20_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_20_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_20_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_20_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_20_20_200.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "square_budget_20_20_20_20",
+      "task": "square",
+      "budget": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "expected_updates": 56500,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_20_20_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/square_budget_20_20_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_20_20_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_20_20_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_20_20_20_20.json",
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_full200",
+      "task": "can",
+      "budget": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_full200.yaml",
+      "out": "/tmp/gap-1009/official500/can_full200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_full200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_full200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_full200.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_place20",
+      "task": "can",
+      "budget": [
+        200,
+        200,
+        200,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_place20.yaml",
+      "out": "/tmp/gap-1009/official500/can_place20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_place20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_place20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_place20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        200,
+        200,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_transport20",
+      "task": "can",
+      "budget": [
+        200,
+        200,
+        20,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_transport20.yaml",
+      "out": "/tmp/gap-1009/official500/can_transport20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_transport20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_transport20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_transport20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        200,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_grasp20",
+      "task": "can",
+      "budget": [
+        200,
+        20,
+        200,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_grasp20.yaml",
+      "out": "/tmp/gap-1009/official500/can_grasp20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_grasp20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_grasp20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_grasp20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_reach20",
+      "task": "can",
+      "budget": [
+        20,
+        200,
+        200,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_reach20.yaml",
+      "out": "/tmp/gap-1009/official500/can_reach20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_reach20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_reach20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_reach20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_200_200_20_20",
+      "task": "can",
+      "budget": [
+        200,
+        200,
+        20,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_200_200_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_200_200_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_200_200_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_200_200_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_200_200_20_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        200,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_200_20_200_20",
+      "task": "can",
+      "budget": [
+        200,
+        20,
+        200,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_200_20_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_200_20_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_200_20_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_200_20_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_200_20_200_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        198,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_200_20_20_200",
+      "task": "can",
+      "budget": [
+        200,
+        20,
+        20,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_200_20_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_200_20_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_200_20_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_200_20_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_200_20_20_200.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_200_200_20",
+      "task": "can",
+      "budget": [
+        20,
+        200,
+        200,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_200_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_200_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_200_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_200_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_200_200_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        200,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_200_20_200",
+      "task": "can",
+      "budget": [
+        20,
+        200,
+        20,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_200_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_200_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_200_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_200_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_200_20_200.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_20_200_200",
+      "task": "can",
+      "budget": [
+        20,
+        20,
+        200,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_20_200_200.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_20_200_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_20_200_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_20_200_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_20_200_200.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        200,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_200_20_20_20",
+      "task": "can",
+      "budget": [
+        200,
+        20,
+        20,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_200_20_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_200_20_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_200_20_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_200_20_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_200_20_20_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        200,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_200_20_20",
+      "task": "can",
+      "budget": [
+        20,
+        200,
+        20,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_200_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_200_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_200_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_200_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_200_20_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        200,
+        20,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_20_200_20",
+      "task": "can",
+      "budget": [
+        20,
+        20,
+        200,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_20_200_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_20_200_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_20_200_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_20_200_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_20_200_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        198,
+        20
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_20_20_200",
+      "task": "can",
+      "budget": [
+        20,
+        20,
+        20,
+        200
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_20_20_200.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_20_20_200",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_20_20_200/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_20_20_200",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_20_20_200.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        20,
+        200
+      ]
+    },
+    {
+      "state": "queued",
+      "evaluation_state": "queued",
+      "name": "can_budget_20_20_20_20",
+      "task": "can",
+      "budget": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "expected_updates": 43000,
+      "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_20_20_20_20.yaml",
+      "out": "/tmp/gap-1009/official500/can_budget_20_20_20_20",
+      "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_20_20_20_20/latest.ckpt",
+      "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_20_20_20_20",
+      "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_20_20_20_20.json",
+      "depends_on": [
+        "square_full200",
+        "square_place20",
+        "square_transport20",
+        "square_grasp20",
+        "square_reach20",
+        "square_budget_200_200_20_20",
+        "square_budget_200_20_200_20",
+        "square_budget_200_20_20_200",
+        "square_budget_20_200_200_20",
+        "square_budget_20_200_20_200",
+        "square_budget_20_20_200_200",
+        "square_budget_200_20_20_20",
+        "square_budget_20_200_20_20",
+        "square_budget_20_20_200_20",
+        "square_budget_20_20_20_200",
+        "square_budget_20_20_20_20"
+      ],
+      "current_updates": 0,
+      "effective_phase_demos": [
+        20,
+        20,
+        20,
+        20
+      ]
+    }
   ]
 }

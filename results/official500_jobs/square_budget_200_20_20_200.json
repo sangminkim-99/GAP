@@ -1,0 +1,18 @@
+{
+  "state": "queued",
+  "evaluation_state": "queued",
+  "name": "square_budget_200_20_20_200",
+  "task": "square",
+  "budget": [
+    200,
+    20,
+    20,
+    200
+  ],
+  "expected_updates": 56500,
+  "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_budget_200_20_20_200.yaml",
+  "out": "/tmp/gap-1009/official500/square_budget_200_20_20_200",
+  "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_budget_200_20_20_200/latest.ckpt",
+  "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_budget_200_20_20_200",
+  "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_budget_200_20_20_200.json"
+}

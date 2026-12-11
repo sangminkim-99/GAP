@@ -2,7 +2,7 @@
 
 **Do all phases of a manipulation task need the same number of demonstrations?**
 
-Current run: [official Square, 500 epochs](#active-experiment-official-square-500-epochs), intact Full200 versus one phase reduced to 20 demos. Training GPUs 0–3; rollout evaluation GPU4 only. The earlier robomimic sweep was stopped and its checkpoints deleted.
+Current run: [official Square, 500 epochs](#active-experiment-official-square-500-epochs), all 16 combinations of phase budgets 200/20 for Square, followed by all 16 for Can. Training GPUs 0–3; rollout evaluation GPU4 only. The earlier robomimic sweep was stopped and its checkpoints deleted.
 
 GAP studies whether a policy can retain task success with many demonstrations near **grasping and placement**, and substantially fewer during **reaching and transport**. We first isolate the effect of demonstration allocation in robosuite / robomimic with a fixed Diffusion Policy. Real experiments are planned with a **UMI gripper and Franka Panda arm**. The project is not tied to plug insertion.
 
@@ -162,7 +162,7 @@ To refresh local artifacts from the running dirac experiment, run `bash scripts/
 
 ## Active experiment: official Square, 500 epochs
 
-The current study has five conditions, in `(reach, grasp, transport, place)` order:
+The study began with the five conditions below, in `(reach, grasp, transport, place)` order. It now queues the complete **16-condition factorial per task: Square first, then Can**. Each of the four phases independently takes a budget of 200 or 20. The five original jobs are reused, so the extension adds 11 Square jobs and 16 Can jobs (32 total, 27 new).
 
 | Condition | Source-demo budget | Input treatment |
 |---|---|---|
@@ -176,7 +176,7 @@ Model, absolute-action conversion, loss, optimizer and EMA come from the unmodif
 
 Only reduced conditions use `gap.official_dataset.PhaseReplayDataset`. Boundaries are computed from the original v1.2 observations (`object[:3]` world position), rather than the v1.5 observation ordering. Every raw frame in an official 16-step window must belong to an admitted phase. Original episode-end padding is preserved, and phase boundaries are never padded or stitched. Normalization uses official formulas fitted solely on frames belonging to admitted windows; excluded raw frames do not influence its statistics. `scripts.validate_official500` checks intact baseline loading, exclusion boundaries, normalization isolation, and tensor shapes against the real dataset. The admitted windows are 28,754 / 19,191 / 20,805 / 24,265 / 16,706 in the table's order, and effective phase-demo counts match all requested budgets.
 
-Training uses GPUs **0–3**, with the fifth condition claimed immediately after one finishes. **Rollout evaluation uses GPU4 only.** The upstream training loop is called directly; the wrapper changes data sampling and defers inline rollouts. It explicitly saves the final epoch because upstream periodic saves end at epoch 450 for a 500-epoch run. After training, the final model is archived and independently evaluated using the original runner, DDPM100, 50 test seeds starting at 100000, and horizon 400. No rollout-based checkpoint selection is used for this pilot. `results/official500_plan.json` and `results/official500_jobs/` record the bounded queue and its status.
+Training uses GPUs **0–3**. Expanded-plan workers wait for their existing worker to exit, then consume the extended queue without interrupting training. Can jobs depend on all 16 Square training jobs reaching a terminal state; a failed Square run remains reported as failed and does not prevent the entire Can study. Within each task, idle GPUs immediately claim the next pending condition. **Rollout evaluation uses GPU4 only.** The upstream training loop is called directly; the wrapper changes data sampling and defers inline rollouts. It explicitly saves the final epoch because upstream periodic saves end at epoch 450 for a 500-epoch run. After training, the final model is archived and independently evaluated using the original runner, DDPM100, 50 test seeds starting at 100000, and horizon 400. No rollout-based checkpoint selection is used for this pilot. `results/official500_plan.json` and `results/official500_jobs/` record the bounded queue and its status. `scripts.extend_official_factorial` generates all 32 matched configs; `scripts.continue_official_factorial` records predecessor and successor worker PIDs in `results/official500_followup_workers.json`. Workers reload the plan between jobs. Can uses its own released CNN config and original PH absolute-action dataset; its intact baseline has 21,807 windows and 86 batches per epoch, so all Can conditions use 43,000 updates. Square remains at 56,500. Full200 for each task uses the intact official dataset loader. All 32 conditions pass boundary and normalization-isolation checks; effective per-phase coverage is reported rather than assuming nominal budgets survive window filtering. Lift, ToolHang and Transport require different phase definitions and are outside this finite queue.
 
 The released pretrained `train_0` best model separately achieved **96% (48/50)** in our official-runner evaluation. Its published selection score is 1.000; these are distinct evaluations. This validates the new environment, and is separate from the fresh 500-epoch Full200 comparison.
 
@@ -221,3 +221,7 @@ For context, the original Diffusion Policy paper uses a 200-demo Square-PH datas
 ## Official training time estimate
 
 A short RTX 3090 benchmark of the official checkpoint model and optimizer at batch 256 measured 0.0413 seconds per update over 20 timed updates after 3 warm-up updates. This uses synthetic GPU-resident data and excludes loading, EMA, saving and rollout evaluation. Pure optimizer work for 550,000 updates projects to 6.31 hours; an initial planning estimate for training with overhead is 8–12 hours, with intermediate rollout evaluation additional. This is an estimate, not a completed training measurement. See `results/official_training_speed.json`.
+
+## Full-factorial coverage caveat
+
+The 200/20 labels count selected source demonstrations, while actual usable supervision can be lower after the official 16-step window filter. Square `(200,20,200,20)` and `(20,20,200,20)` retain effective transport targets from only **39** demos despite selecting 200; the corresponding Can conditions retain 198. These conditions must not be described as having 200 effective transport demos. `results/STATUS.md`, `summary.json`, and `official500_validation.json` report effective counts alongside nominal budgets. This limitation is preserved and reported rather than changing horizon, loss, padding or model settings within the comparison.

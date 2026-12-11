@@ -24,6 +24,12 @@ def claim(root, jobs, mode, gpu):
             state = json.loads(path.read_text())
             if mode == 'train':
                 if state['state'] == 'queued':
+                    lookup = {item['name']: item for item in jobs}
+                    dependencies = [json.loads(Path(lookup[name]['status']).read_text())['state']
+                                    for name in job.get('depends_on', [])]
+                    if any(s not in ['completed', 'failed', 'cancelled'] for s in dependencies):
+                        active = True
+                        continue
                     state.update(state='running', gpu=gpu, started=now())
                     path.write_text(json.dumps(state, indent=2))
                     return job
@@ -36,24 +42,37 @@ def claim(root, jobs, mode, gpu):
                     return job
                 if state['evaluation_state'] == 'running':
                     active = True
-        return 'wait' if mode == 'evaluate' and active else None
+        return 'wait' if active else None
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('mode', choices=['train', 'evaluate'])
     ap.add_argument('--gpu', type=int, required=True)
+    ap.add_argument('--after-pid', type=int, help='Start after an existing worker exits; do not interrupt training')
     args = ap.parse_args()
     if args.mode == 'evaluate' and args.gpu != 4:
         raise ValueError('Rollout evaluation is restricted to GPU4 by user request')
     root = Path.cwd().resolve()
-    jobs = json.loads((root / 'results/official500_plan.json').read_text())
+    if args.after_pid:
+        import psutil
+        try:
+            previous = psutil.Process(args.after_pid)
+            cmd = previous.cmdline()
+            if ('scripts.official_sweep' not in cmd or args.mode not in cmd
+                    or cmd[cmd.index('--gpu')+1] != str(args.gpu)
+                    or Path(previous.cwd()).resolve() != root):
+                raise RuntimeError('Predecessor is not the matching GAP worker')
+            previous.wait()
+        except psutil.NoSuchProcess:
+            pass
     env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(args.gpu), OMP_NUM_THREADS='2',
                MUJOCO_GL='osmesa', WANDB_MODE='offline', PYTHONPATH=str(root) + os.pathsep + str(root/'vendor/diffusion_policy'))
     env['PATH'] = str(root / '.venv-official/bin') + os.pathsep + env.get('PATH', '')
     with open(f'/tmp/gap-gpu-{args.gpu}.lock', 'a') as gpu_lock:
         fcntl.flock(gpu_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         while True:
+            jobs = json.loads((root / 'results/official500_plan.json').read_text())
             memory = int(subprocess.check_output(['nvidia-smi', '-i', str(args.gpu),
                          '--query-gpu=memory.used', '--format=csv,noheader,nounits'], text=True).strip())
             if memory > 500:
@@ -92,6 +111,8 @@ def main():
                 state = json.loads(path.read_text())
                 if args.mode == 'train':
                     state.update(state='completed' if code == 0 else 'failed', finished=now(), exit_code=code)
+                    if code:
+                        state['evaluation_state'] = 'skipped'
                     if code == 0:
                         state.update(json.loads((Path(job['out'])/'completed.json').read_text()))
                 else:

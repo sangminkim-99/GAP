@@ -1,0 +1,17 @@
+{
+  "config_url": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/can_ph/diffusion_policy_cnn/config.yaml",
+  "dataset_archive_url": "https://diffusion-policy.cs.columbia.edu/data/training/robomimic_lowdim.zip",
+  "dataset_member": "robomimic/datasets/can/ph/low_dim_abs.hdf5",
+  "source_demos": 200,
+  "training_epochs": 500,
+  "batch_size": 256,
+  "updates_per_epoch": 86,
+  "optimizer_updates": 43000,
+  "phase_budgets": [
+    200,
+    20
+  ],
+  "conditions": 16,
+  "training_seed": 42,
+  "selection_seed": 0
+}

@@ -1,18 +1,45 @@
 # Experiment status
 
-Snapshot: 2026-12-11T20:57:28.114029+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T21:11:28.364173+09:00 (Asia/Seoul).
 
-## Active official Square study
+## Active official Square / Can factorial study
 
-Full200 uses the unmodified official dataset loader on all 200 intact episodes. Only the four reduced conditions filter phase windows. Every condition uses 500 epochs, 113 updates per epoch, batch 256, absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.
+Full200 uses the unmodified official dataset loader on all 200 intact episodes. Each task has all 16 combinations of phase budgets 200/20. Reduced conditions filter phase windows. Every condition uses 500 epochs and batch 256; Square has 56,500 updates and Can has 43,000, matched within each task. Can starts after all Square training jobs finish. Models use absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.
 
-| Condition | Budget (reach, grasp, transport, place) | Training | Updates | Evaluation | Success |
-|---|---|---|---:|---|---:|
-| square_full200 | (200, 200, 200, 200) | running | 4139/56500 | queued | pending |
-| square_grasp20 | (200, 20, 200, 200) | running | 4090/56500 | queued | pending |
-| square_place20 | (200, 200, 200, 20) | queued | 0/56500 | queued | pending |
-| square_reach20 | (20, 200, 200, 200) | running | 4161/56500 | queued | pending |
-| square_transport20 | (200, 200, 20, 200) | running | 4104/56500 | queued | pending |
+| Condition | Nominal budget (reach, grasp, transport, place) | Effective demos | Training | Updates | Evaluation | Success |
+|---|---|---|---|---:|---|---:|
+| square_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | running | 23229/56500 | queued | pending |
+| square_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | queued | 0/56500 | queued | pending |
+| square_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | running | 22976/56500 | queued | pending |
+| square_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | running | 23126/56500 | queued | pending |
+| square_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | running | 23404/56500 | queued | pending |
+| square_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | queued | 0/56500 | queued | pending |
+| square_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 39, 20) | queued | 0/56500 | queued | pending |
+| square_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | queued | 0/56500 | queued | pending |
+| square_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | queued | 0/56500 | queued | pending |
+| square_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | queued | 0/56500 | queued | pending |
+| square_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | queued | 0/56500 | queued | pending |
+| square_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | queued | 0/56500 | queued | pending |
+| square_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | queued | 0/56500 | queued | pending |
+| square_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 39, 20) | queued | 0/56500 | queued | pending |
+| square_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | queued | 0/56500 | queued | pending |
+| square_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | queued | 0/56500 | queued | pending |
+| can_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | queued | 0/43000 | queued | pending |
+| can_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | queued | 0/43000 | queued | pending |
+| can_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | queued | 0/43000 | queued | pending |
+| can_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | queued | 0/43000 | queued | pending |
+| can_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | queued | 0/43000 | queued | pending |
+| can_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | queued | 0/43000 | queued | pending |
+| can_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 198, 20) | queued | 0/43000 | queued | pending |
+| can_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | queued | 0/43000 | queued | pending |
+| can_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | queued | 0/43000 | queued | pending |
+| can_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | queued | 0/43000 | queued | pending |
+| can_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | queued | 0/43000 | queued | pending |
+| can_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | queued | 0/43000 | queued | pending |
+| can_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | queued | 0/43000 | queued | pending |
+| can_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 198, 20) | queued | 0/43000 | queued | pending |
+| can_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | queued | 0/43000 | queued | pending |
+| can_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | queued | 0/43000 | queued | pending |
 
 Official pretrained Square baseline: **completed**; DDPM100, 50 test episodes. Measured success: 96.0%. [Provenance and status](official_baseline.json). Published checkpoint selection score 1.000 is separate from this evaluation.
 

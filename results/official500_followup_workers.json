@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "train",
+    "gpu": 0,
+    "after_pid": 53753,
+    "pid": 2551
+  },
+  {
+    "mode": "train",
+    "gpu": 1,
+    "after_pid": 53754,
+    "pid": 2552
+  },
+  {
+    "mode": "train",
+    "gpu": 2,
+    "after_pid": 53756,
+    "pid": 2553
+  },
+  {
+    "mode": "train",
+    "gpu": 3,
+    "after_pid": 53757,
+    "pid": 2554
+  },
+  {
+    "mode": "evaluate",
+    "gpu": 4,
+    "after_pid": 55348,
+    "pid": 2555
+  }
+]

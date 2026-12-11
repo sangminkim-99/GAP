@@ -1,0 +1,36 @@
+{
+  "state": "queued",
+  "evaluation_state": "queued",
+  "name": "can_budget_200_20_20_20",
+  "task": "can",
+  "budget": [
+    200,
+    20,
+    20,
+    20
+  ],
+  "expected_updates": 43000,
+  "config": "/data2/sangminkim/robotics/GAP/configs/official500/can_budget_200_20_20_20.yaml",
+  "out": "/tmp/gap-1009/official500/can_budget_200_20_20_20",
+  "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/can_budget_200_20_20_20/latest.ckpt",
+  "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/can_budget_200_20_20_20",
+  "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/can_budget_200_20_20_20.json",
+  "depends_on": [
+    "square_full200",
+    "square_place20",
+    "square_transport20",
+    "square_grasp20",
+    "square_reach20",
+    "square_budget_200_200_20_20",
+    "square_budget_200_20_200_20",
+    "square_budget_200_20_20_200",
+    "square_budget_20_200_200_20",
+    "square_budget_20_200_20_200",
+    "square_budget_20_20_200_200",
+    "square_budget_200_20_20_20",
+    "square_budget_20_200_20_20",
+    "square_budget_20_20_200_20",
+    "square_budget_20_20_20_200",
+    "square_budget_20_20_20_20"
+  ]
+}
