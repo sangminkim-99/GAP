@@ -1,6 +1,6 @@
 # Experiment status
 
-Snapshot: 2026-12-11T20:19:32.953485+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T20:23:16.989614+09:00 (Asia/Seoul).
 
 Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
 
@@ -29,32 +29,30 @@ Supported-demo counts and usable action-target frame counts per phase are includ
 
 | Job | State | Last logged epoch | Evaluated episodes | Success |
 |---|---|---:|---:|---:|
-| can_budget_100_100_100_100_seed0 | completed | 50/50 | 10 | in progress (3/10) |
+| can_budget_100_100_100_100_seed0 | completed | 50/50 | 20 | 25.0% (5/20) |
 | can_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 0 | pending |
 | can_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
-| can_budget_10_100_10_100_seed0 | completed | 50/50 | 9 | in progress (1/9) |
+| can_budget_10_100_10_100_seed0 | completed | 50/50 | 20 | 5.0% (1/20) |
 | can_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 0 | pending |
-| can_budget_10_10_100_10_seed0 | completed | 50/50 | 0 | pending |
-| can_budget_10_10_100_10_seed0_ep200 | running | 81/200 | 0 | pending |
-| can_budget_10_10_10_10_seed0 | completed | 50/50 | 0 | pending |
-| can_budget_10_10_10_10_seed0_ep200 | running | 88/200 | 0 | pending |
+| can_budget_10_10_100_10_seed0 | completed | 50/50 | 14 | in progress (0/14) |
+| can_budget_10_10_100_10_seed0_ep200 | running | 135/200 | 0 | pending |
+| can_budget_10_10_10_10_seed0 | completed | 50/50 | 15 | in progress (3/15) |
+| can_budget_10_10_10_10_seed0_ep200 | running | 141/200 | 0 | pending |
 | square_budget_100_100_100_100_seed0 | completed | 50/50 | 0 | pending |
 | square_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 0 | pending |
 | square_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
 | square_budget_10_100_10_100_seed0 | completed | 50/50 | 0 | pending |
 | square_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 0 | pending |
 | square_budget_10_10_100_10_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_10_10_100_10_seed0_ep200 | running | 82/200 | 0 | pending |
+| square_budget_10_10_100_10_seed0_ep200 | running | 136/200 | 0 | pending |
 | square_budget_10_10_10_10_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_10_10_10_10_seed0_ep200 | running | 83/200 | 0 | pending |
+| square_budget_10_10_10_10_seed0_ep200 | running | 137/200 | 0 | pending |
 
 ## Interpretation
 
 The 5,000-update pilot is a feasibility check. Establish an adequately learned full-data reference before interpreting small differences between allocations. The 20,000-update follow-up repeats the allocations from scratch with a matched schedule; it is not an extension of an already-decayed 50-epoch learning-rate schedule.
 
 With only 20 evaluation rollouts and one training/subset seed, neither similar point estimates nor uniformly poor success establishes equivalence or validates the data-efficiency hypothesis. Square transport-heavy additionally has only 17 source demos with effective transport targets after window filtering.
-
-No condition has completed all planned evaluation rollouts yet. Partial counts are progress only; no ranking is justified.
 
 
 Success is reported only after the planned evaluation is complete. A logged epoch may still be checkpointing. Retained frames and admissible windows are different budgets; these conditions are not frame-matched.

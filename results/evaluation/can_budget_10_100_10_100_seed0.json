@@ -20,7 +20,7 @@
     ]
   },
   "checkpoint": "/tmp/gap-1009/runs/can/can_budget_10_100_10_100_seed0/20261211193029/models/model_epoch_50.pth",
-  "completed_rollouts": 9,
+  "completed_rollouts": 20,
   "planned_rollouts": 20,
   "episodes": [
     {
@@ -96,8 +96,96 @@
       "Horizon": 400,
       "Success_Rate": 0.0,
       "elapsed_seconds": 8.78388715069741
+    },
+    {
+      "seed": 100009,
+      "initial_state_sha256": "b17d9074de907c35ebd46b443986907263cb7d05412ec68ff59836901e38d8ed",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.784569207578897
+    },
+    {
+      "seed": 100010,
+      "initial_state_sha256": "3b404606776e3230b9f5b3cac86225faa4935788be8479b4f0b245bb9898317e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.815636994317174
+    },
+    {
+      "seed": 100011,
+      "initial_state_sha256": "8dd4d647025a2cd23f8f869fdee7be7e9ef41b6f1fb8a06840152523d636dda8",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.778903656639159
+    },
+    {
+      "seed": 100012,
+      "initial_state_sha256": "3ede2ba6c0add9283c9b9bd5783232f76fd460b4a21139ffabbb968b287d4e7c",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.778614208102226
+    },
+    {
+      "seed": 100013,
+      "initial_state_sha256": "af482f6860ea6f8605c4e951e057c7d6bec703b5d5bd6ccdf0abe35fb67c6c19",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.801599153317511
+    },
+    {
+      "seed": 100014,
+      "initial_state_sha256": "cfa264139c625cdb671d89ec5810eaee9bc31debcf36ea260fa4c7724fc22858",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.82022515963763
+    },
+    {
+      "seed": 100015,
+      "initial_state_sha256": "e1257d73251db672a89639f45fe7ba80d170f307082a2273799e231e7fae851a",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.894826688803732
+    },
+    {
+      "seed": 100016,
+      "initial_state_sha256": "d0071d5886495bb2c0662274ec71d804b039f788c1ce72fc6cdd0a9f21447292",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.717123521491885
+    },
+    {
+      "seed": 100017,
+      "initial_state_sha256": "ebfdd77343fb2af41dc2ce9f604dffd9ce43adab5ef1519d1daba278175e0c08",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.669960616156459
+    },
+    {
+      "seed": 100018,
+      "initial_state_sha256": "655481198d24919dcfe7e4c72e7d5cca062768744c19e6bc49fd767e56b45c9e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.8692821636796
+    },
+    {
+      "seed": 100019,
+      "initial_state_sha256": "4c8d9aaf7d1cc7629df7933e303bc5bb541262ea6c5abef64edcccce481d2a1f",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 9.072189804166555
     }
   ],
-  "success_rate": 0.1111111111111111,
-  "complete": false
+  "success_rate": 0.05,
+  "complete": true
 }
