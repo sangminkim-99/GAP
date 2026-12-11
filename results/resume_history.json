@@ -1,0 +1,62 @@
+[
+  {
+    "job": "can_budget_100_100_100_100_seed0",
+    "gpu": 0,
+    "checkpoints": [
+      [
+        "last.pth",
+        15
+      ],
+      [
+        "last_bak.pth",
+        15
+      ]
+    ],
+    "old_pid": 58933
+  },
+  {
+    "job": "can_budget_10_100_10_100_seed0",
+    "gpu": 1,
+    "checkpoints": [
+      [
+        "last.pth",
+        13
+      ],
+      [
+        "last_bak.pth",
+        12
+      ]
+    ],
+    "old_pid": 58934
+  },
+  {
+    "job": "square_budget_100_100_100_100_seed0",
+    "gpu": 2,
+    "checkpoints": [
+      [
+        "last.pth",
+        14
+      ],
+      [
+        "last_bak.pth",
+        14
+      ]
+    ],
+    "old_pid": 58935
+  },
+  {
+    "job": "square_budget_10_100_10_100_seed0",
+    "gpu": 3,
+    "checkpoints": [
+      [
+        "last.pth",
+        14
+      ],
+      [
+        "last_bak.pth",
+        14
+      ]
+    ],
+    "old_pid": 58936
+  }
+]

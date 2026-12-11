@@ -1,0 +1,24 @@
+# Python 3.9.13; Linux-4.15.0-161-generic-x86_64-with-glibc2.27
+# Selected effective package versions; not a complete solver lockfile.
+torch==1.11.0
+torchvision==0.12.0
+numpy==1.26.4
+h5py==3.7.0
+robomimic==0.5.0
+robosuite==1.5.1
+mujoco==3.2.3
+diffusers==0.11.1
+transformers==4.41.2
+huggingface-hub==0.23.4
+numba==0.60.0
+llvmlite==0.43.0
+matplotlib==3.9.4
+imageio==2.37.2
+imageio-ffmpeg==0.4.7
+Pillow==9.2.0
+pytest==7.1.2
+psutil==5.9.0
+tensorboard==2.10.1
+tensorboardX==2.6
+# gym: not installed
+opencv-python==4.6.0.66

@@ -1,0 +1,4430 @@
+{
+  "dataset": "/data2/sangminkim/robotics/GAP/data/can/ph/low_dim_v15.hdf5",
+  "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+  "selection_seed": 0,
+  "phase_order": [
+    "reach",
+    "grasp",
+    "transport",
+    "place"
+  ],
+  "pool": [
+    "demo_105",
+    "demo_6",
+    "demo_168",
+    "demo_90",
+    "demo_65",
+    "demo_159",
+    "demo_71",
+    "demo_165",
+    "demo_111",
+    "demo_179",
+    "demo_92",
+    "demo_91",
+    "demo_171",
+    "demo_152",
+    "demo_157",
+    "demo_72",
+    "demo_131",
+    "demo_126",
+    "demo_54",
+    "demo_142",
+    "demo_139",
+    "demo_158",
+    "demo_180",
+    "demo_0",
+    "demo_117",
+    "demo_39",
+    "demo_191",
+    "demo_138",
+    "demo_153",
+    "demo_119",
+    "demo_68",
+    "demo_99",
+    "demo_198",
+    "demo_136",
+    "demo_163",
+    "demo_60",
+    "demo_145",
+    "demo_5",
+    "demo_123",
+    "demo_80",
+    "demo_116",
+    "demo_89",
+    "demo_10",
+    "demo_172",
+    "demo_13",
+    "demo_35",
+    "demo_83",
+    "demo_160",
+    "demo_154",
+    "demo_84",
+    "demo_36",
+    "demo_144",
+    "demo_112",
+    "demo_167",
+    "demo_17",
+    "demo_75",
+    "demo_187",
+    "demo_150",
+    "demo_70",
+    "demo_192",
+    "demo_109",
+    "demo_25",
+    "demo_155",
+    "demo_41",
+    "demo_87",
+    "demo_42",
+    "demo_174",
+    "demo_133",
+    "demo_124",
+    "demo_53",
+    "demo_102",
+    "demo_118",
+    "demo_98",
+    "demo_170",
+    "demo_122",
+    "demo_28",
+    "demo_93",
+    "demo_18",
+    "demo_106",
+    "demo_132",
+    "demo_141",
+    "demo_186",
+    "demo_16",
+    "demo_47",
+    "demo_43",
+    "demo_189",
+    "demo_8",
+    "demo_140",
+    "demo_64",
+    "demo_183",
+    "demo_82",
+    "demo_30",
+    "demo_94",
+    "demo_135",
+    "demo_97",
+    "demo_195",
+    "demo_44",
+    "demo_1",
+    "demo_149",
+    "demo_2"
+  ],
+  "heldout": [
+    "demo_196",
+    "demo_164",
+    "demo_11",
+    "demo_188",
+    "demo_103",
+    "demo_48",
+    "demo_37",
+    "demo_52",
+    "demo_162",
+    "demo_15",
+    "demo_88",
+    "demo_177",
+    "demo_23",
+    "demo_130",
+    "demo_129",
+    "demo_178",
+    "demo_38",
+    "demo_100",
+    "demo_50",
+    "demo_110",
+    "demo_55",
+    "demo_20",
+    "demo_9",
+    "demo_34",
+    "demo_74",
+    "demo_27",
+    "demo_114",
+    "demo_137",
+    "demo_57",
+    "demo_40",
+    "demo_148",
+    "demo_175",
+    "demo_22",
+    "demo_19",
+    "demo_108",
+    "demo_143",
+    "demo_4",
+    "demo_194",
+    "demo_81",
+    "demo_79",
+    "demo_85",
+    "demo_3",
+    "demo_161",
+    "demo_66",
+    "demo_147",
+    "demo_107",
+    "demo_197",
+    "demo_146",
+    "demo_134",
+    "demo_67",
+    "demo_151",
+    "demo_24",
+    "demo_193",
+    "demo_21",
+    "demo_156",
+    "demo_128",
+    "demo_62",
+    "demo_45",
+    "demo_86",
+    "demo_63",
+    "demo_125",
+    "demo_26",
+    "demo_51",
+    "demo_101",
+    "demo_49",
+    "demo_173",
+    "demo_96",
+    "demo_181",
+    "demo_61",
+    "demo_12",
+    "demo_32",
+    "demo_56",
+    "demo_46",
+    "demo_58",
+    "demo_14",
+    "demo_73",
+    "demo_166",
+    "demo_185",
+    "demo_190",
+    "demo_115",
+    "demo_31",
+    "demo_104",
+    "demo_176",
+    "demo_77",
+    "demo_76",
+    "demo_7",
+    "demo_199",
+    "demo_69",
+    "demo_113",
+    "demo_127",
+    "demo_121",
+    "demo_78",
+    "demo_120",
+    "demo_59",
+    "demo_182",
+    "demo_29",
+    "demo_169",
+    "demo_184",
+    "demo_33",
+    "demo_95"
+  ],
+  "records": {
+    "demo_0": {
+      "length": 118,
+      "segments": {
+        "reach": [
+          0,
+          46
+        ],
+        "grasp": [
+          46,
+          70
+        ],
+        "transport": [
+          70,
+          96
+        ],
+        "place": [
+          96,
+          118
+        ]
+      }
+    },
+    "demo_1": {
+      "length": 118,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          74
+        ],
+        "transport": [
+          74,
+          99
+        ],
+        "place": [
+          99,
+          118
+        ]
+      }
+    },
+    "demo_2": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          76
+        ],
+        "transport": [
+          76,
+          92
+        ],
+        "place": [
+          92,
+          113
+        ]
+      }
+    },
+    "demo_3": {
+      "length": 98,
+      "segments": {
+        "reach": [
+          0,
+          36
+        ],
+        "grasp": [
+          36,
+          62
+        ],
+        "transport": [
+          62,
+          80
+        ],
+        "place": [
+          80,
+          98
+        ]
+      }
+    },
+    "demo_4": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          68
+        ],
+        "transport": [
+          68,
+          85
+        ],
+        "place": [
+          85,
+          102
+        ]
+      }
+    },
+    "demo_5": {
+      "length": 134,
+      "segments": {
+        "reach": [
+          0,
+          51
+        ],
+        "grasp": [
+          51,
+          78
+        ],
+        "transport": [
+          78,
+          119
+        ],
+        "place": [
+          119,
+          134
+        ]
+      }
+    },
+    "demo_6": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          66
+        ],
+        "transport": [
+          66,
+          95
+        ],
+        "place": [
+          95,
+          115
+        ]
+      }
+    },
+    "demo_7": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          74
+        ],
+        "transport": [
+          74,
+          99
+        ],
+        "place": [
+          99,
+          115
+        ]
+      }
+    },
+    "demo_8": {
+      "length": 127,
+      "segments": {
+        "reach": [
+          0,
+          49
+        ],
+        "grasp": [
+          49,
+          72
+        ],
+        "transport": [
+          72,
+          108
+        ],
+        "place": [
+          108,
+          127
+        ]
+      }
+    },
+    "demo_9": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          77
+        ],
+        "transport": [
+          77,
+          102
+        ],
+        "place": [
+          102,
+          120
+        ]
+      }
+    },
+    "demo_10": {
+      "length": 129,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          81
+        ],
+        "transport": [
+          81,
+          106
+        ],
+        "place": [
+          106,
+          129
+        ]
+      }
+    },
+    "demo_11": {
+      "length": 94,
+      "segments": {
+        "reach": [
+          0,
+          26
+        ],
+        "grasp": [
+          26,
+          49
+        ],
+        "transport": [
+          49,
+          70
+        ],
+        "place": [
+          70,
+          94
+        ]
+      }
+    },
+    "demo_12": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          71
+        ],
+        "transport": [
+          71,
+          95
+        ],
+        "place": [
+          95,
+          115
+        ]
+      }
+    },
+    "demo_13": {
+      "length": 129,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          63
+        ],
+        "transport": [
+          63,
+          110
+        ],
+        "place": [
+          110,
+          129
+        ]
+      }
+    },
+    "demo_14": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          67
+        ],
+        "transport": [
+          67,
+          94
+        ],
+        "place": [
+          94,
+          113
+        ]
+      }
+    },
+    "demo_15": {
+      "length": 95,
+      "segments": {
+        "reach": [
+          0,
+          32
+        ],
+        "grasp": [
+          32,
+          56
+        ],
+        "transport": [
+          56,
+          81
+        ],
+        "place": [
+          81,
+          95
+        ]
+      }
+    },
+    "demo_16": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          61
+        ],
+        "transport": [
+          61,
+          119
+        ],
+        "place": [
+          119,
+          136
+        ]
+      }
+    },
+    "demo_17": {
+      "length": 108,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          65
+        ],
+        "transport": [
+          65,
+          92
+        ],
+        "place": [
+          92,
+          108
+        ]
+      }
+    },
+    "demo_18": {
+      "length": 94,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          55
+        ],
+        "transport": [
+          55,
+          76
+        ],
+        "place": [
+          76,
+          94
+        ]
+      }
+    },
+    "demo_19": {
+      "length": 111,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          76
+        ],
+        "transport": [
+          76,
+          95
+        ],
+        "place": [
+          95,
+          111
+        ]
+      }
+    },
+    "demo_20": {
+      "length": 92,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          59
+        ],
+        "transport": [
+          59,
+          77
+        ],
+        "place": [
+          77,
+          92
+        ]
+      }
+    },
+    "demo_21": {
+      "length": 100,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          64
+        ],
+        "transport": [
+          64,
+          84
+        ],
+        "place": [
+          84,
+          100
+        ]
+      }
+    },
+    "demo_22": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          63
+        ],
+        "transport": [
+          63,
+          85
+        ],
+        "place": [
+          85,
+          102
+        ]
+      }
+    },
+    "demo_23": {
+      "length": 142,
+      "segments": {
+        "reach": [
+          0,
+          58
+        ],
+        "grasp": [
+          58,
+          86
+        ],
+        "transport": [
+          86,
+          124
+        ],
+        "place": [
+          124,
+          142
+        ]
+      }
+    },
+    "demo_24": {
+      "length": 108,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          64
+        ],
+        "transport": [
+          64,
+          90
+        ],
+        "place": [
+          90,
+          108
+        ]
+      }
+    },
+    "demo_25": {
+      "length": 131,
+      "segments": {
+        "reach": [
+          0,
+          52
+        ],
+        "grasp": [
+          52,
+          74
+        ],
+        "transport": [
+          74,
+          117
+        ],
+        "place": [
+          117,
+          131
+        ]
+      }
+    },
+    "demo_26": {
+      "length": 112,
+      "segments": {
+        "reach": [
+          0,
+          34
+        ],
+        "grasp": [
+          34,
+          55
+        ],
+        "transport": [
+          55,
+          89
+        ],
+        "place": [
+          89,
+          112
+        ]
+      }
+    },
+    "demo_27": {
+      "length": 124,
+      "segments": {
+        "reach": [
+          0,
+          52
+        ],
+        "grasp": [
+          52,
+          76
+        ],
+        "transport": [
+          76,
+          109
+        ],
+        "place": [
+          109,
+          124
+        ]
+      }
+    },
+    "demo_28": {
+      "length": 141,
+      "segments": {
+        "reach": [
+          0,
+          70
+        ],
+        "grasp": [
+          70,
+          92
+        ],
+        "transport": [
+          92,
+          125
+        ],
+        "place": [
+          125,
+          141
+        ]
+      }
+    },
+    "demo_29": {
+      "length": 107,
+      "segments": {
+        "reach": [
+          0,
+          38
+        ],
+        "grasp": [
+          38,
+          61
+        ],
+        "transport": [
+          61,
+          89
+        ],
+        "place": [
+          89,
+          107
+        ]
+      }
+    },
+    "demo_30": {
+      "length": 127,
+      "segments": {
+        "reach": [
+          0,
+          45
+        ],
+        "grasp": [
+          45,
+          69
+        ],
+        "transport": [
+          69,
+          104
+        ],
+        "place": [
+          104,
+          127
+        ]
+      }
+    },
+    "demo_31": {
+      "length": 96,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          56
+        ],
+        "transport": [
+          56,
+          78
+        ],
+        "place": [
+          78,
+          96
+        ]
+      }
+    },
+    "demo_32": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          30
+        ],
+        "grasp": [
+          30,
+          55
+        ],
+        "transport": [
+          55,
+          87
+        ],
+        "place": [
+          87,
+          110
+        ]
+      }
+    },
+    "demo_33": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          69
+        ],
+        "transport": [
+          69,
+          94
+        ],
+        "place": [
+          94,
+          115
+        ]
+      }
+    },
+    "demo_34": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          65
+        ],
+        "transport": [
+          65,
+          92
+        ],
+        "place": [
+          92,
+          106
+        ]
+      }
+    },
+    "demo_35": {
+      "length": 111,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          63
+        ],
+        "transport": [
+          63,
+          88
+        ],
+        "place": [
+          88,
+          111
+        ]
+      }
+    },
+    "demo_36": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          44
+        ],
+        "grasp": [
+          44,
+          67
+        ],
+        "transport": [
+          67,
+          88
+        ],
+        "place": [
+          88,
+          103
+        ]
+      }
+    },
+    "demo_37": {
+      "length": 116,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          68
+        ],
+        "transport": [
+          68,
+          99
+        ],
+        "place": [
+          99,
+          116
+        ]
+      }
+    },
+    "demo_38": {
+      "length": 107,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          55
+        ],
+        "transport": [
+          55,
+          89
+        ],
+        "place": [
+          89,
+          107
+        ]
+      }
+    },
+    "demo_39": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          62
+        ],
+        "transport": [
+          62,
+          93
+        ],
+        "place": [
+          93,
+          113
+        ]
+      }
+    },
+    "demo_40": {
+      "length": 117,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          63
+        ],
+        "transport": [
+          63,
+          98
+        ],
+        "place": [
+          98,
+          117
+        ]
+      }
+    },
+    "demo_41": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          60
+        ],
+        "grasp": [
+          60,
+          81
+        ],
+        "transport": [
+          81,
+          114
+        ],
+        "place": [
+          114,
+          136
+        ]
+      }
+    },
+    "demo_42": {
+      "length": 117,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          75
+        ],
+        "transport": [
+          75,
+          99
+        ],
+        "place": [
+          99,
+          117
+        ]
+      }
+    },
+    "demo_43": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          65
+        ],
+        "transport": [
+          65,
+          89
+        ],
+        "place": [
+          89,
+          106
+        ]
+      }
+    },
+    "demo_44": {
+      "length": 121,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          77
+        ],
+        "transport": [
+          77,
+          104
+        ],
+        "place": [
+          104,
+          121
+        ]
+      }
+    },
+    "demo_45": {
+      "length": 127,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          74
+        ],
+        "transport": [
+          74,
+          101
+        ],
+        "place": [
+          101,
+          127
+        ]
+      }
+    },
+    "demo_46": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          34
+        ],
+        "grasp": [
+          34,
+          59
+        ],
+        "transport": [
+          59,
+          84
+        ],
+        "place": [
+          84,
+          106
+        ]
+      }
+    },
+    "demo_47": {
+      "length": 129,
+      "segments": {
+        "reach": [
+          0,
+          60
+        ],
+        "grasp": [
+          60,
+          85
+        ],
+        "transport": [
+          85,
+          109
+        ],
+        "place": [
+          109,
+          129
+        ]
+      }
+    },
+    "demo_48": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          64
+        ],
+        "transport": [
+          64,
+          93
+        ],
+        "place": [
+          93,
+          113
+        ]
+      }
+    },
+    "demo_49": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          35
+        ],
+        "grasp": [
+          35,
+          61
+        ],
+        "transport": [
+          61,
+          86
+        ],
+        "place": [
+          86,
+          106
+        ]
+      }
+    },
+    "demo_50": {
+      "length": 112,
+      "segments": {
+        "reach": [
+          0,
+          35
+        ],
+        "grasp": [
+          35,
+          59
+        ],
+        "transport": [
+          59,
+          91
+        ],
+        "place": [
+          91,
+          112
+        ]
+      }
+    },
+    "demo_51": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          65
+        ],
+        "transport": [
+          65,
+          98
+        ],
+        "place": [
+          98,
+          115
+        ]
+      }
+    },
+    "demo_52": {
+      "length": 119,
+      "segments": {
+        "reach": [
+          0,
+          39
+        ],
+        "grasp": [
+          39,
+          64
+        ],
+        "transport": [
+          64,
+          98
+        ],
+        "place": [
+          98,
+          119
+        ]
+      }
+    },
+    "demo_53": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          67
+        ],
+        "transport": [
+          67,
+          97
+        ],
+        "place": [
+          97,
+          115
+        ]
+      }
+    },
+    "demo_54": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          67
+        ],
+        "transport": [
+          67,
+          90
+        ],
+        "place": [
+          90,
+          109
+        ]
+      }
+    },
+    "demo_55": {
+      "length": 101,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          66
+        ],
+        "transport": [
+          66,
+          84
+        ],
+        "place": [
+          84,
+          101
+        ]
+      }
+    },
+    "demo_56": {
+      "length": 101,
+      "segments": {
+        "reach": [
+          0,
+          46
+        ],
+        "grasp": [
+          46,
+          66
+        ],
+        "transport": [
+          66,
+          85
+        ],
+        "place": [
+          85,
+          101
+        ]
+      }
+    },
+    "demo_57": {
+      "length": 119,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          63
+        ],
+        "transport": [
+          63,
+          99
+        ],
+        "place": [
+          99,
+          119
+        ]
+      }
+    },
+    "demo_58": {
+      "length": 125,
+      "segments": {
+        "reach": [
+          0,
+          52
+        ],
+        "grasp": [
+          52,
+          76
+        ],
+        "transport": [
+          76,
+          105
+        ],
+        "place": [
+          105,
+          125
+        ]
+      }
+    },
+    "demo_59": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          39
+        ],
+        "grasp": [
+          39,
+          63
+        ],
+        "transport": [
+          63,
+          93
+        ],
+        "place": [
+          93,
+          113
+        ]
+      }
+    },
+    "demo_60": {
+      "length": 97,
+      "segments": {
+        "reach": [
+          0,
+          33
+        ],
+        "grasp": [
+          33,
+          55
+        ],
+        "transport": [
+          55,
+          77
+        ],
+        "place": [
+          77,
+          97
+        ]
+      }
+    },
+    "demo_61": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          74
+        ],
+        "transport": [
+          74,
+          98
+        ],
+        "place": [
+          98,
+          113
+        ]
+      }
+    },
+    "demo_62": {
+      "length": 121,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          67
+        ],
+        "transport": [
+          67,
+          100
+        ],
+        "place": [
+          100,
+          121
+        ]
+      }
+    },
+    "demo_63": {
+      "length": 130,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          78
+        ],
+        "transport": [
+          78,
+          110
+        ],
+        "place": [
+          110,
+          130
+        ]
+      }
+    },
+    "demo_64": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          36
+        ],
+        "grasp": [
+          36,
+          60
+        ],
+        "transport": [
+          60,
+          84
+        ],
+        "place": [
+          84,
+          103
+        ]
+      }
+    },
+    "demo_65": {
+      "length": 112,
+      "segments": {
+        "reach": [
+          0,
+          46
+        ],
+        "grasp": [
+          46,
+          68
+        ],
+        "transport": [
+          68,
+          93
+        ],
+        "place": [
+          93,
+          112
+        ]
+      }
+    },
+    "demo_66": {
+      "length": 131,
+      "segments": {
+        "reach": [
+          0,
+          52
+        ],
+        "grasp": [
+          52,
+          79
+        ],
+        "transport": [
+          79,
+          112
+        ],
+        "place": [
+          112,
+          131
+        ]
+      }
+    },
+    "demo_67": {
+      "length": 133,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          76
+        ],
+        "transport": [
+          76,
+          114
+        ],
+        "place": [
+          114,
+          133
+        ]
+      }
+    },
+    "demo_68": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          35
+        ],
+        "grasp": [
+          35,
+          62
+        ],
+        "transport": [
+          62,
+          84
+        ],
+        "place": [
+          84,
+          103
+        ]
+      }
+    },
+    "demo_69": {
+      "length": 125,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          68
+        ],
+        "transport": [
+          68,
+          101
+        ],
+        "place": [
+          101,
+          125
+        ]
+      }
+    },
+    "demo_70": {
+      "length": 101,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          62
+        ],
+        "transport": [
+          62,
+          80
+        ],
+        "place": [
+          80,
+          101
+        ]
+      }
+    },
+    "demo_71": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          54
+        ],
+        "transport": [
+          54,
+          92
+        ],
+        "place": [
+          92,
+          109
+        ]
+      }
+    },
+    "demo_72": {
+      "length": 92,
+      "segments": {
+        "reach": [
+          0,
+          26
+        ],
+        "grasp": [
+          26,
+          50
+        ],
+        "transport": [
+          50,
+          76
+        ],
+        "place": [
+          76,
+          92
+        ]
+      }
+    },
+    "demo_73": {
+      "length": 119,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          65
+        ],
+        "transport": [
+          65,
+          100
+        ],
+        "place": [
+          100,
+          119
+        ]
+      }
+    },
+    "demo_74": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          63
+        ],
+        "transport": [
+          63,
+          96
+        ],
+        "place": [
+          96,
+          114
+        ]
+      }
+    },
+    "demo_75": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          45
+        ],
+        "grasp": [
+          45,
+          68
+        ],
+        "transport": [
+          68,
+          84
+        ],
+        "place": [
+          84,
+          103
+        ]
+      }
+    },
+    "demo_76": {
+      "length": 100,
+      "segments": {
+        "reach": [
+          0,
+          32
+        ],
+        "grasp": [
+          32,
+          56
+        ],
+        "transport": [
+          56,
+          85
+        ],
+        "place": [
+          85,
+          100
+        ]
+      }
+    },
+    "demo_77": {
+      "length": 121,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          64
+        ],
+        "transport": [
+          64,
+          102
+        ],
+        "place": [
+          102,
+          121
+        ]
+      }
+    },
+    "demo_78": {
+      "length": 99,
+      "segments": {
+        "reach": [
+          0,
+          35
+        ],
+        "grasp": [
+          35,
+          57
+        ],
+        "transport": [
+          57,
+          80
+        ],
+        "place": [
+          80,
+          99
+        ]
+      }
+    },
+    "demo_79": {
+      "length": 93,
+      "segments": {
+        "reach": [
+          0,
+          28
+        ],
+        "grasp": [
+          28,
+          55
+        ],
+        "transport": [
+          55,
+          75
+        ],
+        "place": [
+          75,
+          93
+        ]
+      }
+    },
+    "demo_80": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          69
+        ],
+        "transport": [
+          69,
+          90
+        ],
+        "place": [
+          90,
+          110
+        ]
+      }
+    },
+    "demo_81": {
+      "length": 150,
+      "segments": {
+        "reach": [
+          0,
+          72
+        ],
+        "grasp": [
+          72,
+          96
+        ],
+        "transport": [
+          96,
+          132
+        ],
+        "place": [
+          132,
+          150
+        ]
+      }
+    },
+    "demo_82": {
+      "length": 94,
+      "segments": {
+        "reach": [
+          0,
+          36
+        ],
+        "grasp": [
+          36,
+          58
+        ],
+        "transport": [
+          58,
+          73
+        ],
+        "place": [
+          73,
+          94
+        ]
+      }
+    },
+    "demo_83": {
+      "length": 108,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          66
+        ],
+        "transport": [
+          66,
+          86
+        ],
+        "place": [
+          86,
+          108
+        ]
+      }
+    },
+    "demo_84": {
+      "length": 105,
+      "segments": {
+        "reach": [
+          0,
+          38
+        ],
+        "grasp": [
+          38,
+          61
+        ],
+        "transport": [
+          61,
+          86
+        ],
+        "place": [
+          86,
+          105
+        ]
+      }
+    },
+    "demo_85": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          66
+        ],
+        "transport": [
+          66,
+          94
+        ],
+        "place": [
+          94,
+          115
+        ]
+      }
+    },
+    "demo_86": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          51
+        ],
+        "grasp": [
+          51,
+          74
+        ],
+        "transport": [
+          74,
+          106
+        ],
+        "place": [
+          106,
+          126
+        ]
+      }
+    },
+    "demo_87": {
+      "length": 88,
+      "segments": {
+        "reach": [
+          0,
+          26
+        ],
+        "grasp": [
+          26,
+          49
+        ],
+        "transport": [
+          49,
+          67
+        ],
+        "place": [
+          67,
+          88
+        ]
+      }
+    },
+    "demo_88": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          63
+        ],
+        "transport": [
+          63,
+          98
+        ],
+        "place": [
+          98,
+          115
+        ]
+      }
+    },
+    "demo_89": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          68
+        ],
+        "transport": [
+          68,
+          95
+        ],
+        "place": [
+          95,
+          115
+        ]
+      }
+    },
+    "demo_90": {
+      "length": 131,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          71
+        ],
+        "transport": [
+          71,
+          111
+        ],
+        "place": [
+          111,
+          131
+        ]
+      }
+    },
+    "demo_91": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          73
+        ],
+        "transport": [
+          73,
+          95
+        ],
+        "place": [
+          95,
+          114
+        ]
+      }
+    },
+    "demo_92": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          69
+        ],
+        "transport": [
+          69,
+          90
+        ],
+        "place": [
+          90,
+          109
+        ]
+      }
+    },
+    "demo_93": {
+      "length": 96,
+      "segments": {
+        "reach": [
+          0,
+          30
+        ],
+        "grasp": [
+          30,
+          55
+        ],
+        "transport": [
+          55,
+          77
+        ],
+        "place": [
+          77,
+          96
+        ]
+      }
+    },
+    "demo_94": {
+      "length": 127,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          70
+        ],
+        "transport": [
+          70,
+          106
+        ],
+        "place": [
+          106,
+          127
+        ]
+      }
+    },
+    "demo_95": {
+      "length": 121,
+      "segments": {
+        "reach": [
+          0,
+          51
+        ],
+        "grasp": [
+          51,
+          77
+        ],
+        "transport": [
+          77,
+          101
+        ],
+        "place": [
+          101,
+          121
+        ]
+      }
+    },
+    "demo_96": {
+      "length": 140,
+      "segments": {
+        "reach": [
+          0,
+          62
+        ],
+        "grasp": [
+          62,
+          84
+        ],
+        "transport": [
+          84,
+          122
+        ],
+        "place": [
+          122,
+          140
+        ]
+      }
+    },
+    "demo_97": {
+      "length": 104,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          60
+        ],
+        "transport": [
+          60,
+          88
+        ],
+        "place": [
+          88,
+          104
+        ]
+      }
+    },
+    "demo_98": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          39
+        ],
+        "grasp": [
+          39,
+          62
+        ],
+        "transport": [
+          62,
+          90
+        ],
+        "place": [
+          90,
+          110
+        ]
+      }
+    },
+    "demo_99": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          44
+        ],
+        "grasp": [
+          44,
+          69
+        ],
+        "transport": [
+          69,
+          93
+        ],
+        "place": [
+          93,
+          113
+        ]
+      }
+    },
+    "demo_100": {
+      "length": 118,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          55
+        ],
+        "transport": [
+          55,
+          97
+        ],
+        "place": [
+          97,
+          118
+        ]
+      }
+    },
+    "demo_101": {
+      "length": 131,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          78
+        ],
+        "transport": [
+          78,
+          112
+        ],
+        "place": [
+          112,
+          131
+        ]
+      }
+    },
+    "demo_102": {
+      "length": 105,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          70
+        ],
+        "transport": [
+          70,
+          87
+        ],
+        "place": [
+          87,
+          105
+        ]
+      }
+    },
+    "demo_103": {
+      "length": 96,
+      "segments": {
+        "reach": [
+          0,
+          26
+        ],
+        "grasp": [
+          26,
+          50
+        ],
+        "transport": [
+          50,
+          76
+        ],
+        "place": [
+          76,
+          96
+        ]
+      }
+    },
+    "demo_104": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          65
+        ],
+        "transport": [
+          65,
+          96
+        ],
+        "place": [
+          96,
+          120
+        ]
+      }
+    },
+    "demo_105": {
+      "length": 127,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          71
+        ],
+        "transport": [
+          71,
+          109
+        ],
+        "place": [
+          109,
+          127
+        ]
+      }
+    },
+    "demo_106": {
+      "length": 121,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          66
+        ],
+        "transport": [
+          66,
+          102
+        ],
+        "place": [
+          102,
+          121
+        ]
+      }
+    },
+    "demo_107": {
+      "length": 113,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          67
+        ],
+        "transport": [
+          67,
+          93
+        ],
+        "place": [
+          93,
+          113
+        ]
+      }
+    },
+    "demo_108": {
+      "length": 94,
+      "segments": {
+        "reach": [
+          0,
+          33
+        ],
+        "grasp": [
+          33,
+          55
+        ],
+        "transport": [
+          55,
+          77
+        ],
+        "place": [
+          77,
+          94
+        ]
+      }
+    },
+    "demo_109": {
+      "length": 123,
+      "segments": {
+        "reach": [
+          0,
+          45
+        ],
+        "grasp": [
+          45,
+          67
+        ],
+        "transport": [
+          67,
+          109
+        ],
+        "place": [
+          109,
+          123
+        ]
+      }
+    },
+    "demo_110": {
+      "length": 124,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          73
+        ],
+        "transport": [
+          73,
+          105
+        ],
+        "place": [
+          105,
+          124
+        ]
+      }
+    },
+    "demo_111": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          31
+        ],
+        "grasp": [
+          31,
+          55
+        ],
+        "transport": [
+          55,
+          86
+        ],
+        "place": [
+          86,
+          106
+        ]
+      }
+    },
+    "demo_112": {
+      "length": 107,
+      "segments": {
+        "reach": [
+          0,
+          35
+        ],
+        "grasp": [
+          35,
+          57
+        ],
+        "transport": [
+          57,
+          85
+        ],
+        "place": [
+          85,
+          107
+        ]
+      }
+    },
+    "demo_113": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          61
+        ],
+        "transport": [
+          61,
+          94
+        ],
+        "place": [
+          94,
+          115
+        ]
+      }
+    },
+    "demo_114": {
+      "length": 124,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          72
+        ],
+        "transport": [
+          72,
+          101
+        ],
+        "place": [
+          101,
+          124
+        ]
+      }
+    },
+    "demo_115": {
+      "length": 105,
+      "segments": {
+        "reach": [
+          0,
+          38
+        ],
+        "grasp": [
+          38,
+          61
+        ],
+        "transport": [
+          61,
+          87
+        ],
+        "place": [
+          87,
+          105
+        ]
+      }
+    },
+    "demo_116": {
+      "length": 82,
+      "segments": {
+        "reach": [
+          0,
+          24
+        ],
+        "grasp": [
+          24,
+          47
+        ],
+        "transport": [
+          47,
+          66
+        ],
+        "place": [
+          66,
+          82
+        ]
+      }
+    },
+    "demo_117": {
+      "length": 128,
+      "segments": {
+        "reach": [
+          0,
+          45
+        ],
+        "grasp": [
+          45,
+          66
+        ],
+        "transport": [
+          66,
+          104
+        ],
+        "place": [
+          104,
+          128
+        ]
+      }
+    },
+    "demo_118": {
+      "length": 85,
+      "segments": {
+        "reach": [
+          0,
+          26
+        ],
+        "grasp": [
+          26,
+          49
+        ],
+        "transport": [
+          49,
+          68
+        ],
+        "place": [
+          68,
+          85
+        ]
+      }
+    },
+    "demo_119": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          69
+        ],
+        "transport": [
+          69,
+          99
+        ],
+        "place": [
+          99,
+          120
+        ]
+      }
+    },
+    "demo_120": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          30
+        ],
+        "grasp": [
+          30,
+          53
+        ],
+        "transport": [
+          53,
+          83
+        ],
+        "place": [
+          83,
+          102
+        ]
+      }
+    },
+    "demo_121": {
+      "length": 96,
+      "segments": {
+        "reach": [
+          0,
+          30
+        ],
+        "grasp": [
+          30,
+          54
+        ],
+        "transport": [
+          54,
+          76
+        ],
+        "place": [
+          76,
+          96
+        ]
+      }
+    },
+    "demo_122": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          78
+        ],
+        "transport": [
+          78,
+          105
+        ],
+        "place": [
+          105,
+          126
+        ]
+      }
+    },
+    "demo_123": {
+      "length": 146,
+      "segments": {
+        "reach": [
+          0,
+          62
+        ],
+        "grasp": [
+          62,
+          87
+        ],
+        "transport": [
+          87,
+          125
+        ],
+        "place": [
+          125,
+          146
+        ]
+      }
+    },
+    "demo_124": {
+      "length": 129,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          77
+        ],
+        "transport": [
+          77,
+          115
+        ],
+        "place": [
+          115,
+          129
+        ]
+      }
+    },
+    "demo_125": {
+      "length": 131,
+      "segments": {
+        "reach": [
+          0,
+          62
+        ],
+        "grasp": [
+          62,
+          85
+        ],
+        "transport": [
+          85,
+          109
+        ],
+        "place": [
+          109,
+          131
+        ]
+      }
+    },
+    "demo_126": {
+      "length": 117,
+      "segments": {
+        "reach": [
+          0,
+          57
+        ],
+        "grasp": [
+          57,
+          78
+        ],
+        "transport": [
+          78,
+          99
+        ],
+        "place": [
+          99,
+          117
+        ]
+      }
+    },
+    "demo_127": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          34
+        ],
+        "grasp": [
+          34,
+          58
+        ],
+        "transport": [
+          58,
+          83
+        ],
+        "place": [
+          83,
+          103
+        ]
+      }
+    },
+    "demo_128": {
+      "length": 107,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          67
+        ],
+        "transport": [
+          67,
+          83
+        ],
+        "place": [
+          83,
+          107
+        ]
+      }
+    },
+    "demo_129": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          76
+        ],
+        "transport": [
+          76,
+          98
+        ],
+        "place": [
+          98,
+          114
+        ]
+      }
+    },
+    "demo_130": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          49
+        ],
+        "grasp": [
+          49,
+          74
+        ],
+        "transport": [
+          74,
+          123
+        ],
+        "place": [
+          123,
+          136
+        ]
+      }
+    },
+    "demo_131": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          55
+        ],
+        "grasp": [
+          55,
+          77
+        ],
+        "transport": [
+          77,
+          105
+        ],
+        "place": [
+          105,
+          126
+        ]
+      }
+    },
+    "demo_132": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          69
+        ],
+        "transport": [
+          69,
+          95
+        ],
+        "place": [
+          95,
+          115
+        ]
+      }
+    },
+    "demo_133": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          65
+        ],
+        "transport": [
+          65,
+          86
+        ],
+        "place": [
+          86,
+          102
+        ]
+      }
+    },
+    "demo_134": {
+      "length": 139,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          73
+        ],
+        "transport": [
+          73,
+          117
+        ],
+        "place": [
+          117,
+          139
+        ]
+      }
+    },
+    "demo_135": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          78
+        ],
+        "transport": [
+          78,
+          107
+        ],
+        "place": [
+          107,
+          126
+        ]
+      }
+    },
+    "demo_136": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          75
+        ],
+        "transport": [
+          75,
+          92
+        ],
+        "place": [
+          92,
+          109
+        ]
+      }
+    },
+    "demo_137": {
+      "length": 128,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          77
+        ],
+        "transport": [
+          77,
+          108
+        ],
+        "place": [
+          108,
+          128
+        ]
+      }
+    },
+    "demo_138": {
+      "length": 101,
+      "segments": {
+        "reach": [
+          0,
+          37
+        ],
+        "grasp": [
+          37,
+          61
+        ],
+        "transport": [
+          61,
+          86
+        ],
+        "place": [
+          86,
+          101
+        ]
+      }
+    },
+    "demo_139": {
+      "length": 123,
+      "segments": {
+        "reach": [
+          0,
+          59
+        ],
+        "grasp": [
+          59,
+          82
+        ],
+        "transport": [
+          82,
+          104
+        ],
+        "place": [
+          104,
+          123
+        ]
+      }
+    },
+    "demo_140": {
+      "length": 98,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          64
+        ],
+        "transport": [
+          64,
+          80
+        ],
+        "place": [
+          80,
+          98
+        ]
+      }
+    },
+    "demo_141": {
+      "length": 132,
+      "segments": {
+        "reach": [
+          0,
+          59
+        ],
+        "grasp": [
+          59,
+          85
+        ],
+        "transport": [
+          85,
+          112
+        ],
+        "place": [
+          112,
+          132
+        ]
+      }
+    },
+    "demo_142": {
+      "length": 139,
+      "segments": {
+        "reach": [
+          0,
+          51
+        ],
+        "grasp": [
+          51,
+          76
+        ],
+        "transport": [
+          76,
+          116
+        ],
+        "place": [
+          116,
+          139
+        ]
+      }
+    },
+    "demo_143": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          79
+        ],
+        "transport": [
+          79,
+          114
+        ],
+        "place": [
+          114,
+          136
+        ]
+      }
+    },
+    "demo_144": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          65
+        ],
+        "transport": [
+          65,
+          91
+        ],
+        "place": [
+          91,
+          109
+        ]
+      }
+    },
+    "demo_145": {
+      "length": 143,
+      "segments": {
+        "reach": [
+          0,
+          63
+        ],
+        "grasp": [
+          63,
+          87
+        ],
+        "transport": [
+          87,
+          120
+        ],
+        "place": [
+          120,
+          143
+        ]
+      }
+    },
+    "demo_146": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          57
+        ],
+        "grasp": [
+          57,
+          84
+        ],
+        "transport": [
+          84,
+          119
+        ],
+        "place": [
+          119,
+          136
+        ]
+      }
+    },
+    "demo_147": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          55
+        ],
+        "grasp": [
+          55,
+          77
+        ],
+        "transport": [
+          77,
+          104
+        ],
+        "place": [
+          104,
+          120
+        ]
+      }
+    },
+    "demo_148": {
+      "length": 118,
+      "segments": {
+        "reach": [
+          0,
+          39
+        ],
+        "grasp": [
+          39,
+          64
+        ],
+        "transport": [
+          64,
+          97
+        ],
+        "place": [
+          97,
+          118
+        ]
+      }
+    },
+    "demo_149": {
+      "length": 137,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          79
+        ],
+        "transport": [
+          79,
+          118
+        ],
+        "place": [
+          118,
+          137
+        ]
+      }
+    },
+    "demo_150": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          71
+        ],
+        "transport": [
+          71,
+          106
+        ],
+        "place": [
+          106,
+          126
+        ]
+      }
+    },
+    "demo_151": {
+      "length": 132,
+      "segments": {
+        "reach": [
+          0,
+          61
+        ],
+        "grasp": [
+          61,
+          86
+        ],
+        "transport": [
+          86,
+          118
+        ],
+        "place": [
+          118,
+          132
+        ]
+      }
+    },
+    "demo_152": {
+      "length": 119,
+      "segments": {
+        "reach": [
+          0,
+          62
+        ],
+        "grasp": [
+          62,
+          84
+        ],
+        "transport": [
+          84,
+          102
+        ],
+        "place": [
+          102,
+          119
+        ]
+      }
+    },
+    "demo_153": {
+      "length": 107,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          62
+        ],
+        "transport": [
+          62,
+          87
+        ],
+        "place": [
+          87,
+          107
+        ]
+      }
+    },
+    "demo_154": {
+      "length": 151,
+      "segments": {
+        "reach": [
+          0,
+          59
+        ],
+        "grasp": [
+          59,
+          82
+        ],
+        "transport": [
+          82,
+          129
+        ],
+        "place": [
+          129,
+          151
+        ]
+      }
+    },
+    "demo_155": {
+      "length": 144,
+      "segments": {
+        "reach": [
+          0,
+          65
+        ],
+        "grasp": [
+          65,
+          87
+        ],
+        "transport": [
+          87,
+          123
+        ],
+        "place": [
+          123,
+          144
+        ]
+      }
+    },
+    "demo_156": {
+      "length": 124,
+      "segments": {
+        "reach": [
+          0,
+          51
+        ],
+        "grasp": [
+          51,
+          77
+        ],
+        "transport": [
+          77,
+          105
+        ],
+        "place": [
+          105,
+          124
+        ]
+      }
+    },
+    "demo_157": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          49
+        ],
+        "grasp": [
+          49,
+          72
+        ],
+        "transport": [
+          72,
+          103
+        ],
+        "place": [
+          103,
+          120
+        ]
+      }
+    },
+    "demo_158": {
+      "length": 123,
+      "segments": {
+        "reach": [
+          0,
+          49
+        ],
+        "grasp": [
+          49,
+          74
+        ],
+        "transport": [
+          74,
+          103
+        ],
+        "place": [
+          103,
+          123
+        ]
+      }
+    },
+    "demo_159": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          43
+        ],
+        "grasp": [
+          43,
+          65
+        ],
+        "transport": [
+          65,
+          84
+        ],
+        "place": [
+          84,
+          102
+        ]
+      }
+    },
+    "demo_160": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          45
+        ],
+        "grasp": [
+          45,
+          71
+        ],
+        "transport": [
+          71,
+          93
+        ],
+        "place": [
+          93,
+          110
+        ]
+      }
+    },
+    "demo_161": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          54
+        ],
+        "grasp": [
+          54,
+          77
+        ],
+        "transport": [
+          77,
+          99
+        ],
+        "place": [
+          99,
+          120
+        ]
+      }
+    },
+    "demo_162": {
+      "length": 132,
+      "segments": {
+        "reach": [
+          0,
+          60
+        ],
+        "grasp": [
+          60,
+          82
+        ],
+        "transport": [
+          82,
+          112
+        ],
+        "place": [
+          112,
+          132
+        ]
+      }
+    },
+    "demo_163": {
+      "length": 139,
+      "segments": {
+        "reach": [
+          0,
+          61
+        ],
+        "grasp": [
+          61,
+          85
+        ],
+        "transport": [
+          85,
+          118
+        ],
+        "place": [
+          118,
+          139
+        ]
+      }
+    },
+    "demo_164": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          67
+        ],
+        "transport": [
+          67,
+          95
+        ],
+        "place": [
+          95,
+          110
+        ]
+      }
+    },
+    "demo_165": {
+      "length": 117,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          64
+        ],
+        "transport": [
+          64,
+          97
+        ],
+        "place": [
+          97,
+          117
+        ]
+      }
+    },
+    "demo_166": {
+      "length": 133,
+      "segments": {
+        "reach": [
+          0,
+          64
+        ],
+        "grasp": [
+          64,
+          88
+        ],
+        "transport": [
+          88,
+          113
+        ],
+        "place": [
+          113,
+          133
+        ]
+      }
+    },
+    "demo_167": {
+      "length": 99,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          64
+        ],
+        "transport": [
+          64,
+          83
+        ],
+        "place": [
+          83,
+          99
+        ]
+      }
+    },
+    "demo_168": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          68
+        ],
+        "transport": [
+          68,
+          85
+        ],
+        "place": [
+          85,
+          103
+        ]
+      }
+    },
+    "demo_169": {
+      "length": 102,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          64
+        ],
+        "transport": [
+          64,
+          83
+        ],
+        "place": [
+          83,
+          102
+        ]
+      }
+    },
+    "demo_170": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          71
+        ],
+        "transport": [
+          71,
+          87
+        ],
+        "place": [
+          87,
+          103
+        ]
+      }
+    },
+    "demo_171": {
+      "length": 111,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          75
+        ],
+        "transport": [
+          75,
+          94
+        ],
+        "place": [
+          94,
+          111
+        ]
+      }
+    },
+    "demo_172": {
+      "length": 125,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          71
+        ],
+        "transport": [
+          71,
+          107
+        ],
+        "place": [
+          107,
+          125
+        ]
+      }
+    },
+    "demo_173": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          40
+        ],
+        "grasp": [
+          40,
+          63
+        ],
+        "transport": [
+          63,
+          90
+        ],
+        "place": [
+          90,
+          109
+        ]
+      }
+    },
+    "demo_174": {
+      "length": 120,
+      "segments": {
+        "reach": [
+          0,
+          39
+        ],
+        "grasp": [
+          39,
+          61
+        ],
+        "transport": [
+          61,
+          95
+        ],
+        "place": [
+          95,
+          120
+        ]
+      }
+    },
+    "demo_175": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          66
+        ],
+        "transport": [
+          66,
+          92
+        ],
+        "place": [
+          92,
+          114
+        ]
+      }
+    },
+    "demo_176": {
+      "length": 136,
+      "segments": {
+        "reach": [
+          0,
+          55
+        ],
+        "grasp": [
+          55,
+          83
+        ],
+        "transport": [
+          83,
+          116
+        ],
+        "place": [
+          116,
+          136
+        ]
+      }
+    },
+    "demo_177": {
+      "length": 125,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          71
+        ],
+        "transport": [
+          71,
+          108
+        ],
+        "place": [
+          108,
+          125
+        ]
+      }
+    },
+    "demo_178": {
+      "length": 119,
+      "segments": {
+        "reach": [
+          0,
+          59
+        ],
+        "grasp": [
+          59,
+          80
+        ],
+        "transport": [
+          80,
+          101
+        ],
+        "place": [
+          101,
+          119
+        ]
+      }
+    },
+    "demo_179": {
+      "length": 103,
+      "segments": {
+        "reach": [
+          0,
+          46
+        ],
+        "grasp": [
+          46,
+          68
+        ],
+        "transport": [
+          68,
+          83
+        ],
+        "place": [
+          83,
+          103
+        ]
+      }
+    },
+    "demo_180": {
+      "length": 140,
+      "segments": {
+        "reach": [
+          0,
+          72
+        ],
+        "grasp": [
+          72,
+          96
+        ],
+        "transport": [
+          96,
+          118
+        ],
+        "place": [
+          118,
+          140
+        ]
+      }
+    },
+    "demo_181": {
+      "length": 122,
+      "segments": {
+        "reach": [
+          0,
+          48
+        ],
+        "grasp": [
+          48,
+          71
+        ],
+        "transport": [
+          71,
+          100
+        ],
+        "place": [
+          100,
+          122
+        ]
+      }
+    },
+    "demo_182": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          58
+        ],
+        "grasp": [
+          58,
+          81
+        ],
+        "transport": [
+          81,
+          105
+        ],
+        "place": [
+          105,
+          126
+        ]
+      }
+    },
+    "demo_183": {
+      "length": 122,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          75
+        ],
+        "transport": [
+          75,
+          97
+        ],
+        "place": [
+          97,
+          122
+        ]
+      }
+    },
+    "demo_184": {
+      "length": 130,
+      "segments": {
+        "reach": [
+          0,
+          60
+        ],
+        "grasp": [
+          60,
+          83
+        ],
+        "transport": [
+          83,
+          106
+        ],
+        "place": [
+          106,
+          130
+        ]
+      }
+    },
+    "demo_185": {
+      "length": 130,
+      "segments": {
+        "reach": [
+          0,
+          41
+        ],
+        "grasp": [
+          41,
+          66
+        ],
+        "transport": [
+          66,
+          101
+        ],
+        "place": [
+          101,
+          130
+        ]
+      }
+    },
+    "demo_186": {
+      "length": 106,
+      "segments": {
+        "reach": [
+          0,
+          47
+        ],
+        "grasp": [
+          47,
+          69
+        ],
+        "transport": [
+          69,
+          89
+        ],
+        "place": [
+          89,
+          106
+        ]
+      }
+    },
+    "demo_187": {
+      "length": 109,
+      "segments": {
+        "reach": [
+          0,
+          44
+        ],
+        "grasp": [
+          44,
+          69
+        ],
+        "transport": [
+          69,
+          90
+        ],
+        "place": [
+          90,
+          109
+        ]
+      }
+    },
+    "demo_188": {
+      "length": 118,
+      "segments": {
+        "reach": [
+          0,
+          58
+        ],
+        "grasp": [
+          58,
+          82
+        ],
+        "transport": [
+          82,
+          101
+        ],
+        "place": [
+          101,
+          118
+        ]
+      }
+    },
+    "demo_189": {
+      "length": 148,
+      "segments": {
+        "reach": [
+          0,
+          72
+        ],
+        "grasp": [
+          72,
+          101
+        ],
+        "transport": [
+          101,
+          132
+        ],
+        "place": [
+          132,
+          148
+        ]
+      }
+    },
+    "demo_190": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          65
+        ],
+        "transport": [
+          65,
+          88
+        ],
+        "place": [
+          88,
+          110
+        ]
+      }
+    },
+    "demo_191": {
+      "length": 95,
+      "segments": {
+        "reach": [
+          0,
+          33
+        ],
+        "grasp": [
+          33,
+          55
+        ],
+        "transport": [
+          55,
+          77
+        ],
+        "place": [
+          77,
+          95
+        ]
+      }
+    },
+    "demo_192": {
+      "length": 115,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          77
+        ],
+        "transport": [
+          77,
+          98
+        ],
+        "place": [
+          98,
+          115
+        ]
+      }
+    },
+    "demo_193": {
+      "length": 138,
+      "segments": {
+        "reach": [
+          0,
+          53
+        ],
+        "grasp": [
+          53,
+          78
+        ],
+        "transport": [
+          78,
+          118
+        ],
+        "place": [
+          118,
+          138
+        ]
+      }
+    },
+    "demo_194": {
+      "length": 108,
+      "segments": {
+        "reach": [
+          0,
+          44
+        ],
+        "grasp": [
+          44,
+          69
+        ],
+        "transport": [
+          69,
+          92
+        ],
+        "place": [
+          92,
+          108
+        ]
+      }
+    },
+    "demo_195": {
+      "length": 110,
+      "segments": {
+        "reach": [
+          0,
+          42
+        ],
+        "grasp": [
+          42,
+          67
+        ],
+        "transport": [
+          67,
+          92
+        ],
+        "place": [
+          92,
+          110
+        ]
+      }
+    },
+    "demo_196": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          52
+        ],
+        "grasp": [
+          52,
+          76
+        ],
+        "transport": [
+          76,
+          94
+        ],
+        "place": [
+          94,
+          114
+        ]
+      }
+    },
+    "demo_197": {
+      "length": 114,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          75
+        ],
+        "transport": [
+          75,
+          90
+        ],
+        "place": [
+          90,
+          114
+        ]
+      }
+    },
+    "demo_198": {
+      "length": 126,
+      "segments": {
+        "reach": [
+          0,
+          50
+        ],
+        "grasp": [
+          50,
+          75
+        ],
+        "transport": [
+          75,
+          108
+        ],
+        "place": [
+          108,
+          126
+        ]
+      }
+    },
+    "demo_199": {
+      "length": 96,
+      "segments": {
+        "reach": [
+          0,
+          32
+        ],
+        "grasp": [
+          32,
+          59
+        ],
+        "transport": [
+          59,
+          77
+        ],
+        "place": [
+          77,
+          96
+        ]
+      }
+    }
+  },
+  "rejected": {},
+  "annotation": {
+    "lift_height": 0.03,
+    "near_distance": 0.12,
+    "target_radius": 0.06,
+    "sustained": 3,
+    "object_pos_start": 7,
+    "grasp_lead": 6,
+    "lift_settle": 6,
+    "place_lead": 8
+  },
+  "frame_stack": 2,
+  "seq_length": 16
+}

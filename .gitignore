@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+vendor/
+runs/
+*.hdf5
+*.pth
+*.mp4
+*.log
+!results/can/*.mp4
+!results/square/*.mp4

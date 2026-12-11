@@ -1,0 +1,366 @@
+{
+  "allocations": [
+    {
+      "task": "can",
+      "budget": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "frames": 11599,
+      "windows": 9999,
+      "frames_by_phase": {
+        "reach": 4583,
+        "grasp": 2380,
+        "transport": 2734,
+        "place": 1902
+      },
+      "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+      "supported_demos": {
+        "reach": 100,
+        "grasp": 100,
+        "transport": 100,
+        "place": 100
+      },
+      "usable_action_frames": {
+        "reach": 4583,
+        "grasp": 2380,
+        "transport": 2734,
+        "place": 1802
+      }
+    },
+    {
+      "task": "can",
+      "budget": [
+        100,
+        10,
+        100,
+        10
+      ],
+      "frames": 7738,
+      "windows": 4699,
+      "frames_by_phase": {
+        "reach": 4583,
+        "grasp": 231,
+        "transport": 2734,
+        "place": 190
+      },
+      "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+      "supported_demos": {
+        "reach": 100,
+        "grasp": 10,
+        "transport": 95,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 4493,
+        "grasp": 231,
+        "transport": 2570,
+        "place": 180
+      }
+    },
+    {
+      "task": "can",
+      "budget": [
+        10,
+        100,
+        10,
+        100
+      ],
+      "frames": 4986,
+      "windows": 1955,
+      "frames_by_phase": {
+        "reach": 419,
+        "grasp": 2380,
+        "transport": 285,
+        "place": 1902
+      },
+      "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 100,
+        "transport": 10,
+        "place": 85
+      },
+      "usable_action_frames": {
+        "reach": 419,
+        "grasp": 2290,
+        "transport": 285,
+        "place": 1586
+      }
+    },
+    {
+      "task": "can",
+      "budget": [
+        10,
+        10,
+        100,
+        10
+      ],
+      "frames": 3574,
+      "windows": 1975,
+      "frames_by_phase": {
+        "reach": 419,
+        "grasp": 231,
+        "transport": 2734,
+        "place": 190
+      },
+      "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 10,
+        "transport": 95,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 419,
+        "grasp": 231,
+        "transport": 2570,
+        "place": 180
+      }
+    },
+    {
+      "task": "can",
+      "budget": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "frames": 1125,
+      "windows": 965,
+      "frames_by_phase": {
+        "reach": 419,
+        "grasp": 231,
+        "transport": 285,
+        "place": 190
+      },
+      "sha256": "3f2eb92e0a5025d0095e866ac16cc8092d6a762abe27dec90dbaff9027282962",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 10,
+        "transport": 10,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 419,
+        "grasp": 231,
+        "transport": 285,
+        "place": 180
+      }
+    },
+    {
+      "task": "square",
+      "budget": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "frames": 15091,
+      "windows": 13491,
+      "frames_by_phase": {
+        "reach": 5280,
+        "grasp": 2874,
+        "transport": 976,
+        "place": 5961
+      },
+      "sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+      "supported_demos": {
+        "reach": 100,
+        "grasp": 100,
+        "transport": 100,
+        "place": 100
+      },
+      "usable_action_frames": {
+        "reach": 5280,
+        "grasp": 2874,
+        "transport": 976,
+        "place": 5861
+      }
+    },
+    {
+      "task": "square",
+      "budget": [
+        100,
+        10,
+        100,
+        10
+      ],
+      "frames": 7078,
+      "windows": 4623,
+      "frames_by_phase": {
+        "reach": 5280,
+        "grasp": 270,
+        "transport": 976,
+        "place": 552
+      },
+      "sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+      "supported_demos": {
+        "reach": 100,
+        "grasp": 10,
+        "transport": 17,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 5190,
+        "grasp": 270,
+        "transport": 226,
+        "place": 542
+      }
+    },
+    {
+      "task": "square",
+      "budget": [
+        10,
+        100,
+        10,
+        100
+      ],
+      "frames": 9464,
+      "windows": 6424,
+      "frames_by_phase": {
+        "reach": 537,
+        "grasp": 2874,
+        "transport": 92,
+        "place": 5961
+      },
+      "sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 100,
+        "transport": 10,
+        "place": 100
+      },
+      "usable_action_frames": {
+        "reach": 537,
+        "grasp": 2784,
+        "transport": 92,
+        "place": 5861
+      }
+    },
+    {
+      "task": "square",
+      "budget": [
+        10,
+        10,
+        100,
+        10
+      ],
+      "frames": 2335,
+      "windows": 1320,
+      "frames_by_phase": {
+        "reach": 537,
+        "grasp": 270,
+        "transport": 976,
+        "place": 552
+      },
+      "sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 10,
+        "transport": 17,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 537,
+        "grasp": 270,
+        "transport": 226,
+        "place": 542
+      }
+    },
+    {
+      "task": "square",
+      "budget": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "frames": 1451,
+      "windows": 1291,
+      "frames_by_phase": {
+        "reach": 537,
+        "grasp": 270,
+        "transport": 92,
+        "place": 552
+      },
+      "sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+      "supported_demos": {
+        "reach": 10,
+        "grasp": 10,
+        "transport": 10,
+        "place": 10
+      },
+      "usable_action_frames": {
+        "reach": 537,
+        "grasp": 270,
+        "transport": 92,
+        "place": 542
+      }
+    }
+  ],
+  "runs": [
+    {
+      "name": "can_budget_100_100_100_100_seed0",
+      "status": {
+        "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_100_100_100_100_seed0.json",
+        "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_100_100_100_100.json",
+        "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_100_100_100_100_seed0.json",
+        "gpu": 0,
+        "resume": true,
+        "pid": 64895,
+        "started": "2026-12-11T10:36:06.277204+00:00",
+        "state": "running"
+      },
+      "last_epoch": 18,
+      "evaluation": null
+    },
+    {
+      "name": "can_budget_10_100_10_100_seed0",
+      "status": {
+        "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_10_100_10_100_seed0.json",
+        "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_10_100_10_100.json",
+        "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_10_100_10_100_seed0.json",
+        "gpu": 1,
+        "resume": true,
+        "pid": 64897,
+        "started": "2026-12-11T10:36:06.284199+00:00",
+        "state": "running"
+      },
+      "last_epoch": 16,
+      "evaluation": null
+    },
+    {
+      "name": "square_budget_100_100_100_100_seed0",
+      "status": {
+        "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_100_100_100_100_seed0.json",
+        "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_100_100_100_100.json",
+        "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_100_100_100_100_seed0.json",
+        "gpu": 2,
+        "resume": true,
+        "pid": 64899,
+        "started": "2026-12-11T10:36:06.294790+00:00",
+        "state": "running"
+      },
+      "last_epoch": 17,
+      "evaluation": null
+    },
+    {
+      "name": "square_budget_10_100_10_100_seed0",
+      "status": {
+        "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_10_100_10_100_seed0.json",
+        "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_10_100_10_100.json",
+        "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_10_100_10_100_seed0.json",
+        "gpu": 3,
+        "resume": true,
+        "pid": 64901,
+        "started": "2026-12-11T10:36:06.308127+00:00",
+        "state": "running"
+      },
+      "last_epoch": 17,
+      "evaluation": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gap-manipulation"
+version = "0.1.0"
+description = "Phase-budget experiments for robot manipulation"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23,<2", "h5py>=3.7", "matplotlib>=3.6", "imageio[ffmpeg]>=2.22", "Pillow>=9"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["gap*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

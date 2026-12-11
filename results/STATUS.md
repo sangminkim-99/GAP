@@ -1,0 +1,46 @@
+# Experiment status
+
+Snapshot: 2026-12-11T19:38:28.169560+09:00 (Asia/Seoul).
+
+Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
+
+Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. 50 epochs × 100 updates, batch size 64. Official DDPM sampler (100 denoising steps).
+
+Training GPUs: 0–3. Evaluation GPU: 4. Four conditions per task: Full-100, interaction-heavy, transport-heavy, Uniform-10. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.
+
+## Dataset allocation
+
+| Task | Budget (reach, grasp, transport, place) | Retained frames | Windows | Eligible / rejected |
+|---|---|---:|---:|---:|
+| can | (100, 100, 100, 100) | 11599 | 9999 | 200 / 0 |
+| can | (100, 10, 100, 10) | 7738 | 4699 | 200 / 0 |
+| can | (10, 100, 10, 100) | 4986 | 1955 | 200 / 0 |
+| can | (10, 10, 100, 10) | 3574 | 1975 | 200 / 0 |
+| can | (10, 10, 10, 10) | 1125 | 965 | 200 / 0 |
+| square | (100, 100, 100, 100) | 15091 | 13491 | 200 / 0 |
+| square | (100, 10, 100, 10) | 7078 | 4623 | 200 / 0 |
+| square | (10, 100, 10, 100) | 9464 | 6424 | 200 / 0 |
+| square | (10, 10, 100, 10) | 2335 | 1320 | 200 / 0 |
+| square | (10, 10, 10, 10) | 1451 | 1291 | 200 / 0 |
+
+Supported-demo counts and usable action-target frame counts per phase are included in `summary.json`. Nominal phase budgets can overstate effective supervision when a phase is shorter than the sequence horizon.
+
+## Training and evaluation
+
+| Job | State | Last logged epoch | Evaluated episodes | Success |
+|---|---|---:|---:|---:|
+| can_budget_100_100_100_100_seed0 | running | 18 | 0 | pending |
+| can_budget_10_100_10_100_seed0 | running | 16 | 0 | pending |
+| square_budget_100_100_100_100_seed0 | running | 17 | 0 | pending |
+| square_budget_10_100_10_100_seed0 | running | 17 | 0 | pending |
+
+Success is reported only after the planned evaluation is complete. A logged epoch may still be checkpointing. Retained frames and admissible windows are different budgets; these conditions are not frame-matched.
+
+## Inspect the cuts
+
+- [Can timeline and phase clips](can/index.html)
+- [Square timeline and phase clips](square/index.html)
+
+Videos replay source demonstrations, not learned-policy rollouts. The small source-demo audit videos, plots and HTML are committed and viewable after cloning. Training rollout videos and model checkpoints remain outside Git.
+
+Training was initially launched with inline evaluation, then resumed from upstream optimizer / EMA checkpoints with inline evaluation disabled. Resume is not bit-exact because upstream does not save all RNG states. No pre-resume success rate is used.
