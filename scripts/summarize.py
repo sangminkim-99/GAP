@@ -1,5 +1,6 @@
 """Write an honest snapshot of manifests, training progress and finished evaluation."""
 import datetime
+import fcntl
 import json
 import re
 from pathlib import Path
@@ -9,8 +10,8 @@ def main():
     result_dir = Path("results"); result_dir.mkdir(exist_ok=True)
     lines = ["# Experiment status", "", f"Snapshot: {datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat()} (Asia/Seoul).", "",
              "Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.", "",
-             "Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. Pilot: 50 epochs × 100 updates. Convergence follow-up: 200 epochs × 100 updates. Batch size 64. Official DDPM sampler (100 denoising steps).", "",
-             "Training GPUs: 0–3. Evaluation GPU: 4. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.", "",
+             "Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. Pilot: 50 epochs × 100 updates. Convergence follow-up: 200 epochs × 100 updates. Batch size 64. Unified DDIM sampler (10 denoising steps); previous DDPM-100 evaluations are archived separately.", "",
+             "Training GPUs: 0–3. Evaluation GPUs: 4–5. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.", "",
              "## Dataset allocation", "", "| Task | Budget (reach, grasp, transport, place) | Retained frames | Windows | Eligible / rejected |", "|---|---|---:|---:|---:|"]
     allocations = []
     for p in sorted(Path("data").glob("*/manifests/budget_*.json")):
@@ -54,4 +55,8 @@ def main():
     print(result_dir / "STATUS.md")
 
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    Path("results").mkdir(exist_ok=True)
+    with open("results/summary.lock", "a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        main()

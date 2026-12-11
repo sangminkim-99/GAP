@@ -1,6 +1,26 @@
 {
+  "sampler": {
+    "type": "DDIM",
+    "num_inference_timesteps": 10,
+    "num_train_timesteps": 100,
+    "beta_schedule": "squaredcos_cap_v2",
+    "prediction_type": "epsilon",
+    "eta": 0.0,
+    "timesteps": [
+      90,
+      80,
+      70,
+      60,
+      50,
+      40,
+      30,
+      20,
+      10,
+      0
+    ]
+  },
   "checkpoint": "/tmp/gap-1009/runs/can/can_budget_10_100_10_100_seed0/20261211193029/models/model_epoch_50.pth",
-  "completed_rollouts": 1,
+  "completed_rollouts": 9,
   "planned_rollouts": 20,
   "episodes": [
     {
@@ -9,10 +29,75 @@
       "Return": 0.0,
       "Horizon": 400,
       "Success_Rate": 0.0,
-      "elapsed_seconds": 36.16864157654345,
+      "elapsed_seconds": 11.765728928148746,
       "video_path": "/data2/sangminkim/robotics/GAP/results/evaluation/videos/can_budget_10_100_10_100_seed0_seed100000.mp4"
+    },
+    {
+      "seed": 100001,
+      "initial_state_sha256": "3d82350651287e1498e5e98e10a7996e7622291e217d39616e12b9f7744b8d06",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 9.829171380959451,
+      "video_path": "/data2/sangminkim/robotics/GAP/results/evaluation/videos/can_budget_10_100_10_100_seed0_seed100001.mp4"
+    },
+    {
+      "seed": 100002,
+      "initial_state_sha256": "aa09bd0865aa03c27b2b2a51a364b2f37ae726ba4fc576e95c77041233b86f76",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.856387388892472
+    },
+    {
+      "seed": 100003,
+      "initial_state_sha256": "189579dfbe04171435d02cdac0bf7a3d9d34cf05ce62b8bf59ea5c16ec4359ac",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 9.033336577005684
+    },
+    {
+      "seed": 100004,
+      "initial_state_sha256": "cff0e95ac4906a7dc480613983beabc9c6d6ad26f471832367d1b538b92226c0",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.910363253206015
+    },
+    {
+      "seed": 100005,
+      "initial_state_sha256": "69ce597d8b56d375abd05e49a8defd8e6865c4783e88fff6fe708636cfd8a9d3",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.826939679682255
+    },
+    {
+      "seed": 100006,
+      "initial_state_sha256": "07af9984e651261e721744607290d237aef0db14a609915d9c4d550f147f054f",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.821031180210412
+    },
+    {
+      "seed": 100007,
+      "initial_state_sha256": "426a50765b7b532de492f9c1b125a3d3c3532b9bc458256ac6f0991726cf249c",
+      "Return": 1.0,
+      "Horizon": 135,
+      "Success_Rate": 1.0,
+      "elapsed_seconds": 3.727894324809313
+    },
+    {
+      "seed": 100008,
+      "initial_state_sha256": "90be561f4659804321d6f4c9539c158f862926cf1e859a016cf529977d11639e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.78388715069741
     }
   ],
-  "success_rate": 0.0,
+  "success_rate": 0.1111111111111111,
   "complete": false
 }

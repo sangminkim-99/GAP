@@ -1,0 +1,14 @@
+{
+  "sampler": "DDIM",
+  "steps": 10,
+  "eta": 0,
+  "rollouts": 20,
+  "seed_start": 100000,
+  "horizon": 400,
+  "gpus": [
+    4,
+    5
+  ],
+  "archive": "evaluation_ddpm100",
+  "changed": "2026-12-11T11:18:03.783056+00:00"
+}

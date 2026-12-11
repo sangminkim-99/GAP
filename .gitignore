@@ -15,3 +15,5 @@ runs/
 artifacts/
 runs_before_nvme_*/
 results/*.lock
+results/evaluation/*.lock
+results/evaluation/*.tmp

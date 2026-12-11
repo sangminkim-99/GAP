@@ -169,6 +169,14 @@ The active dirac `runs/` directory points to private NVMe scratch under `/tmp/ga
 
 After the eight 5,000-update pilots, the next bounded plan contains ten **20,000-update** runs: Can / Square × Full-100, interaction-heavy, Uniform-10, transport-heavy, and motion-heavy. The first jobs prioritize full-data and interaction-heavy references. These runs start fresh with a matched 200-epoch schedule; extending a finished 50-epoch cosine schedule would not be the same experiment. They remain single-seed, low-dimensional experiments.
 
-`scripts.sweep_worker` uses a shared file lock to claim each queued job exactly once. Four workers on GPUs 0–3 immediately claim the next pending condition when a job exits; a busy GPU is left alone. `results/convergence_plan.json` records the finite plan. The follow-up evaluator waits for the original pilot evaluation queue, then uses the same GPU 4 for the new plan. Training and evaluation proceed independently.
+`scripts.sweep_worker` uses a shared file lock to claim each queued job exactly once. Four workers on GPUs 0–3 immediately claim the next pending condition when a job exits; a busy GPU is left alone. `results/convergence_plan.json` records the finite plan. Evaluation now uses two workers on GPUs 4 and 5 sharing per-condition file locks. Both consume one combined plan covering pilot and convergence checkpoints; completed evaluations are skipped. Training and evaluation proceed independently.
 
 Completed evaluation counts and partial counts are reported separately in `results/STATUS.md`. Do not rank allocations using incomplete evaluations. If full-data success remains poor, first investigate convergence, policy settings and task failures rather than interpreting similarly poor allocation scores as data efficiency. Future evaluator processes also record maximum object lift and two sample rollout videos per checkpoint; these are diagnostics, not a validated grasp/contact classifier.
+
+## Evaluation protocol: DDIM 10 steps
+
+All current checkpoint evaluations use **DDIM with 10 inference steps and eta=0**, while preserving the checkpoint's trained forward-noise schedule. This is an inference-only change; network weights, trained diffusion steps, evaluation seeds, 20 rollouts and horizon 400 are unchanged. `gap/sampling.py` copies and checks the training scheduler settings, then switches the official policy's inference scheduler. Every result JSON records sampler type, step count and timestep list.
+
+Previous DDPM-100 results, including completed and partial evaluations, are retained in `results/evaluation_ddpm100/`. They must not be mixed with the DDIM-10 comparison in `results/evaluation/`. All 18 pilot/convergence checkpoints are reevaluated under the unified protocol from `results/evaluation_plan.json`.
+
+EGL's device ordering differs from CUDA ordering on dirac. `gap/rendering.py` queries `EGL_CUDA_DEVICE_NV` to map the physical GPU before launching a worker, so inference and sample-video rendering remain on the same GPU. This avoids accidentally occupying GPU 7 for graphics when inference uses GPU 4.
