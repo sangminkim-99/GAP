@@ -1,0 +1,149 @@
+{
+  "checkpoint": "/tmp/gap-1009/runs/can/can_budget_100_100_100_100_seed0/20261211193029/models/model_epoch_50.pth",
+  "completed_rollouts": 20,
+  "planned_rollouts": 20,
+  "episodes": [
+    {
+      "seed": 100000,
+      "initial_state_sha256": "0c423ba756e22b4ec066367a7e7c4ee1e975bfcceb5e930c282575f79e95d06b",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100001,
+      "initial_state_sha256": "3d82350651287e1498e5e98e10a7996e7622291e217d39616e12b9f7744b8d06",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100002,
+      "initial_state_sha256": "aa09bd0865aa03c27b2b2a51a364b2f37ae726ba4fc576e95c77041233b86f76",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100003,
+      "initial_state_sha256": "189579dfbe04171435d02cdac0bf7a3d9d34cf05ce62b8bf59ea5c16ec4359ac",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100004,
+      "initial_state_sha256": "cff0e95ac4906a7dc480613983beabc9c6d6ad26f471832367d1b538b92226c0",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100005,
+      "initial_state_sha256": "69ce597d8b56d375abd05e49a8defd8e6865c4783e88fff6fe708636cfd8a9d3",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100006,
+      "initial_state_sha256": "07af9984e651261e721744607290d237aef0db14a609915d9c4d550f147f054f",
+      "Return": 1.0,
+      "Horizon": 85,
+      "Success_Rate": 1.0
+    },
+    {
+      "seed": 100007,
+      "initial_state_sha256": "426a50765b7b532de492f9c1b125a3d3c3532b9bc458256ac6f0991726cf249c",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100008,
+      "initial_state_sha256": "90be561f4659804321d6f4c9539c158f862926cf1e859a016cf529977d11639e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100009,
+      "initial_state_sha256": "b17d9074de907c35ebd46b443986907263cb7d05412ec68ff59836901e38d8ed",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100010,
+      "initial_state_sha256": "3b404606776e3230b9f5b3cac86225faa4935788be8479b4f0b245bb9898317e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100011,
+      "initial_state_sha256": "8dd4d647025a2cd23f8f869fdee7be7e9ef41b6f1fb8a06840152523d636dda8",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100012,
+      "initial_state_sha256": "3ede2ba6c0add9283c9b9bd5783232f76fd460b4a21139ffabbb968b287d4e7c",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100013,
+      "initial_state_sha256": "af482f6860ea6f8605c4e951e057c7d6bec703b5d5bd6ccdf0abe35fb67c6c19",
+      "Return": 1.0,
+      "Horizon": 95,
+      "Success_Rate": 1.0
+    },
+    {
+      "seed": 100014,
+      "initial_state_sha256": "cfa264139c625cdb671d89ec5810eaee9bc31debcf36ea260fa4c7724fc22858",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100015,
+      "initial_state_sha256": "e1257d73251db672a89639f45fe7ba80d170f307082a2273799e231e7fae851a",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100016,
+      "initial_state_sha256": "d0071d5886495bb2c0662274ec71d804b039f788c1ce72fc6cdd0a9f21447292",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100017,
+      "initial_state_sha256": "ebfdd77343fb2af41dc2ce9f604dffd9ce43adab5ef1519d1daba278175e0c08",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0
+    },
+    {
+      "seed": 100018,
+      "initial_state_sha256": "655481198d24919dcfe7e4c72e7d5cca062768744c19e6bc49fd767e56b45c9e",
+      "Return": 1.0,
+      "Horizon": 87,
+      "Success_Rate": 1.0
+    },
+    {
+      "seed": 100019,
+      "initial_state_sha256": "4c8d9aaf7d1cc7629df7933e303bc5bb541262ea6c5abef64edcccce481d2a1f",
+      "Return": 1.0,
+      "Horizon": 90,
+      "Success_Rate": 1.0
+    }
+  ],
+  "success_rate": 0.2,
+  "complete": true
+}

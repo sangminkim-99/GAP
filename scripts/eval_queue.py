@@ -11,9 +11,22 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--gpu", type=int, default=4)
     ap.add_argument("--rollouts", type=int, default=20)
+    ap.add_argument("--plan", type=Path)
+    ap.add_argument("--after-pid", type=int)
     args = ap.parse_args()
+    if args.after_pid:
+        import psutil
+        try:
+            previous = psutil.Process(args.after_pid)
+            if "scripts.eval_queue" not in previous.cmdline():
+                raise RuntimeError("Refusing to wait on an unrelated process")
+            previous.wait()
+        except psutil.NoSuchProcess:
+            pass
     budgets = ["100_100_100_100", "10_100_10_100", "10_10_100_10", "10_10_10_10"]
     names = [(task, f"{task}_budget_{b}_seed0") for task in ["can", "square"] for b in budgets]
+    if args.plan:
+        names = [(job["name"].split("_")[0], job["name"]) for job in json.loads(args.plan.read_text())]
     out = Path("results/evaluation"); out.mkdir(parents=True, exist_ok=True)
     pending = list(names)
     while pending:

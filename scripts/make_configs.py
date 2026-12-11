@@ -13,6 +13,7 @@ def main():
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     ap.add_argument("--rgb", action="store_true")
     ap.add_argument("--rollouts", type=int, default=50)
+    ap.add_argument("--tag", default="")
     args = ap.parse_args()
     import robomimic
     template = Path(robomimic.__file__).parent / "exps/templates/diffusion_policy.json"
@@ -22,7 +23,7 @@ def main():
         m = json.loads(manifest.read_text())
         for seed in args.seeds:
             cfg = json.loads(template.read_text())
-            name = f"{out.name}_{manifest.stem}_seed{seed}"
+            name = f"{out.name}_{manifest.stem}_seed{seed}" + (f"_{args.tag}" if args.tag else "")
             cfg["train"].update(data=[{"path": m["dataset"]}], output_dir=str(out.parent.parent / "runs" / out.name),
                                 seed=seed, num_epochs=args.epochs, batch_size=64,
                                 hdf5_cache_mode="low_dim", pad_seq_length=False,

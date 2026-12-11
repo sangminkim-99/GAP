@@ -1,0 +1,10 @@
+{
+  "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_100_100_100_100_seed0_ep200.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_100_100_100_100.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_100_100_100_100_seed0_ep200.json",
+  "gpu": 0,
+  "resume": false,
+  "pid": 45938,
+  "started": "2026-12-11T10:58:40.847826+00:00",
+  "state": "running"
+}

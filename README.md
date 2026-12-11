@@ -164,3 +164,11 @@ The pinned upstream trainer writes a roughly 1 GB `last.pth` and copies `last_ba
 The active dirac `runs/` directory points to private NVMe scratch under `/tmp/gap-<uid>/runs`. Original disk-backed runs are preserved in `runs_before_nvme_<timestamp>/`. On successful training, each worker copies the final named model and config to persistent `artifacts/checkpoints/<experiment>/` before marking the job complete. Evaluation prefers the runtime model and falls back to that archive. Intermediate scratch checkpoints are temporary; final artifacts and audit reports are preserved separately.
 
 `python -m scripts.profile_progress` measures before/after epoch wall time from TensorBoard timestamps; `results/performance_fix.json` records the migration checkpoints. The migration resumes optimizer / scheduler / EMA state, but upstream does not restore all RNG states, so continuation is not bit-exact.
+
+## Automatic experiment queue and interpretation
+
+After the eight 5,000-update pilots, the next bounded plan contains ten **20,000-update** runs: Can / Square × Full-100, interaction-heavy, Uniform-10, transport-heavy, and motion-heavy. The first jobs prioritize full-data and interaction-heavy references. These runs start fresh with a matched 200-epoch schedule; extending a finished 50-epoch cosine schedule would not be the same experiment. They remain single-seed, low-dimensional experiments.
+
+`scripts.sweep_worker` uses a shared file lock to claim each queued job exactly once. Four workers on GPUs 0–3 immediately claim the next pending condition when a job exits; a busy GPU is left alone. `results/convergence_plan.json` records the finite plan. The follow-up evaluator waits for the original pilot evaluation queue, then uses the same GPU 4 for the new plan. Training and evaluation proceed independently.
+
+Completed evaluation counts and partial counts are reported separately in `results/STATUS.md`. Do not rank allocations using incomplete evaluations. If full-data success remains poor, first investigate convergence, policy settings and task failures rather than interpreting similarly poor allocation scores as data efficiency. Future evaluator processes also record maximum object lift and two sample rollout videos per checkpoint; these are diagnostics, not a validated grasp/contact classifier.

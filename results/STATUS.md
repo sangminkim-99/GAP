@@ -1,12 +1,12 @@
 # Experiment status
 
-Snapshot: 2026-12-11T19:52:20.802468+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T20:02:21.267271+09:00 (Asia/Seoul).
 
 Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
 
-Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. 50 epochs × 100 updates, batch size 64. Official DDPM sampler (100 denoising steps).
+Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. Pilot: 50 epochs × 100 updates. Convergence follow-up: 200 epochs × 100 updates. Batch size 64. Official DDPM sampler (100 denoising steps).
 
-Training GPUs: 0–3. Evaluation GPU: 4. Four conditions per task: Full-100, interaction-heavy, transport-heavy, Uniform-10. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.
+Training GPUs: 0–3. Evaluation GPU: 4. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.
 
 ## Dataset allocation
 
@@ -29,14 +29,31 @@ Supported-demo counts and usable action-target frame counts per phase are includ
 
 | Job | State | Last logged epoch | Evaluated episodes | Success |
 |---|---|---:|---:|---:|
-| can_budget_100_100_100_100_seed0 | completed | 50 | 0 | pending |
-| can_budget_10_100_10_100_seed0 | completed | 50 | 0 | pending |
-| can_budget_10_10_100_10_seed0 | running | 4 | 0 | pending |
-| can_budget_10_10_10_10_seed0 | running | 4 | 0 | pending |
-| square_budget_100_100_100_100_seed0 | completed | 50 | 0 | pending |
-| square_budget_10_100_10_100_seed0 | completed | 50 | 0 | pending |
-| square_budget_10_10_100_10_seed0 | running | 4 | 0 | pending |
-| square_budget_10_10_10_10_seed0 | running | 6 | 0 | pending |
+| can_budget_100_100_100_100_seed0 | completed | 50/50 | 20 | 20.0% (4/20) |
+| can_budget_100_100_100_100_seed0_ep200 | running | 48/200 | 0 | pending |
+| can_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| can_budget_10_100_10_100_seed0 | completed | 50/50 | 1 | in progress (0/1) |
+| can_budget_10_100_10_100_seed0_ep200 | running | 48/200 | 0 | pending |
+| can_budget_10_10_100_10_seed0 | completed | 50/50 | 0 | pending |
+| can_budget_10_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| can_budget_10_10_10_10_seed0 | completed | 50/50 | 0 | pending |
+| can_budget_10_10_10_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| square_budget_100_100_100_100_seed0 | completed | 50/50 | 0 | pending |
+| square_budget_100_100_100_100_seed0_ep200 | running | 47/200 | 0 | pending |
+| square_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| square_budget_10_100_10_100_seed0 | completed | 50/50 | 0 | pending |
+| square_budget_10_100_10_100_seed0_ep200 | running | 48/200 | 0 | pending |
+| square_budget_10_10_100_10_seed0 | completed | 50/50 | 0 | pending |
+| square_budget_10_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| square_budget_10_10_10_10_seed0 | completed | 50/50 | 0 | pending |
+| square_budget_10_10_10_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+
+## Interpretation
+
+The 5,000-update pilot is a feasibility check. Establish an adequately learned full-data reference before interpreting small differences between allocations. The 20,000-update follow-up repeats the allocations from scratch with a matched schedule; it is not an extension of an already-decayed 50-epoch learning-rate schedule.
+
+With only 20 evaluation rollouts and one training/subset seed, neither similar point estimates nor uniformly poor success establishes equivalence or validates the data-efficiency hypothesis. Square transport-heavy additionally has only 17 source demos with effective transport targets after window filtering.
+
 
 Success is reported only after the planned evaluation is complete. A logged epoch may still be checkpointing. Retained frames and admissible windows are different budgets; these conditions are not frame-matched.
 

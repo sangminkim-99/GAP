@@ -1,0 +1,5 @@
+{
+  "state": "queued",
+  "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_10_10_100_10_seed0_ep200.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_10_10_100_10.json"
+}

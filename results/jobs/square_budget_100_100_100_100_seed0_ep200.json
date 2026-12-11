@@ -1,0 +1,10 @@
+{
+  "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_100_100_100_100_seed0_ep200.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_100_100_100_100.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_100_100_100_100_seed0_ep200.json",
+  "gpu": 2,
+  "resume": false,
+  "pid": 45955,
+  "started": "2026-12-11T10:58:40.855190+00:00",
+  "state": "running"
+}

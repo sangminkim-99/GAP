@@ -14,3 +14,4 @@ runs/
 !results/square/*.mp4
 artifacts/
 runs_before_nvme_*/
+results/*.lock
