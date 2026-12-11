@@ -1,6 +1,6 @@
 # Experiment status
 
-Snapshot: 2026-12-11T19:41:37.516712+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T19:52:20.802468+09:00 (Asia/Seoul).
 
 Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
 
@@ -29,14 +29,14 @@ Supported-demo counts and usable action-target frame counts per phase are includ
 
 | Job | State | Last logged epoch | Evaluated episodes | Success |
 |---|---|---:|---:|---:|
-| can_budget_100_100_100_100_seed0 | running | 21 | 0 | pending |
-| can_budget_10_100_10_100_seed0 | running | 20 | 0 | pending |
-| can_budget_10_10_100_10_seed0 | queued | pending | 0 | pending |
-| can_budget_10_10_10_10_seed0 | queued | pending | 0 | pending |
-| square_budget_100_100_100_100_seed0 | running | 21 | 0 | pending |
-| square_budget_10_100_10_100_seed0 | running | 21 | 0 | pending |
-| square_budget_10_10_100_10_seed0 | queued | pending | 0 | pending |
-| square_budget_10_10_10_10_seed0 | queued | pending | 0 | pending |
+| can_budget_100_100_100_100_seed0 | completed | 50 | 0 | pending |
+| can_budget_10_100_10_100_seed0 | completed | 50 | 0 | pending |
+| can_budget_10_10_100_10_seed0 | running | 4 | 0 | pending |
+| can_budget_10_10_10_10_seed0 | running | 4 | 0 | pending |
+| square_budget_100_100_100_100_seed0 | completed | 50 | 0 | pending |
+| square_budget_10_100_10_100_seed0 | completed | 50 | 0 | pending |
+| square_budget_10_10_100_10_seed0 | running | 4 | 0 | pending |
+| square_budget_10_10_10_10_seed0 | running | 6 | 0 | pending |
 
 Success is reported only after the planned evaluation is complete. A logged epoch may still be checkpointing. Retained frames and admissible windows are different budgets; these conditions are not frame-matched.
 
@@ -48,3 +48,9 @@ Success is reported only after the planned evaluation is complete. A logged epoc
 Videos replay source demonstrations, not learned-policy rollouts. The small source-demo audit videos, plots and HTML are committed and viewable after cloning. Training rollout videos and model checkpoints remain outside Git.
 
 Training was initially launched with inline evaluation, then resumed from upstream optimizer / EMA checkpoints with inline evaluation disabled. Resume is not bit-exact because upstream does not save all RNG states. No pre-resume success rate is used.
+
+## Training I/O correction
+
+Active checkpoints now use private NVMe scratch; resume snapshots are saved at epoch 1, every 10 epochs, and the final epoch. Named checkpoint schedules remain unchanged. Final models/configs are copied to persistent `artifacts/checkpoints/` before job completion. Original disk-backed runs are retained.
+
+See `performance_profile.json` for TensorBoard-derived before/after epoch wall times and `gpu_profile.json` for the sampled GPU utilization. Storage migration resumed saved optimizer/scheduler/EMA state; continuation is not bit-exact because upstream omits full RNG state.

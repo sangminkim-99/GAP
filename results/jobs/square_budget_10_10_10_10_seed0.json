@@ -1,6 +1,10 @@
 {
-  "state": "queued",
+  "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_10_10_10_10_seed0.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_10_10_10_10.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_10_10_10_10_seed0.json",
   "gpu": 3,
-  "task": "square",
-  "budget": "10_10_10_10"
+  "resume": false,
+  "pid": 30586,
+  "started": "2026-12-11T10:51:46.234718+00:00",
+  "state": "running"
 }

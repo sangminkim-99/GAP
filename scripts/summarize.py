@@ -36,6 +36,10 @@ def main():
               "## Inspect the cuts", "", "- [Can timeline and phase clips](can/index.html)", "- [Square timeline and phase clips](square/index.html)", "",
               "Videos replay source demonstrations, not learned-policy rollouts. The small source-demo audit videos, plots and HTML are committed and viewable after cloning. Training rollout videos and model checkpoints remain outside Git.", "",
               "Training was initially launched with inline evaluation, then resumed from upstream optimizer / EMA checkpoints with inline evaluation disabled. Resume is not bit-exact because upstream does not save all RNG states. No pre-resume success rate is used.", ""]
+    if (result_dir / "performance_fix.json").exists():
+        lines += ["## Training I/O correction", "",
+                  "Active checkpoints now use private NVMe scratch; resume snapshots are saved at epoch 1, every 10 epochs, and the final epoch. Named checkpoint schedules remain unchanged. Final models/configs are copied to persistent `artifacts/checkpoints/` before job completion. Original disk-backed runs are retained.", "",
+                  "See `performance_profile.json` for TensorBoard-derived before/after epoch wall times and `gpu_profile.json` for the sampled GPU utilization. Storage migration resumed saved optimizer/scheduler/EMA state; continuation is not bit-exact because upstream omits full RNG state.", ""]
     (result_dir / "STATUS.md").write_text("\n".join(lines))
     (result_dir / "summary.json").write_text(json.dumps(dict(allocations=allocations, runs=runs), indent=2) + "\n")
     print(result_dir / "STATUS.md")

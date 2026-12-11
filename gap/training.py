@@ -38,7 +38,7 @@ class WindowSubset:
         return f"GAP WindowSubset(admitted={len(self)}, original={len(self.dataset)})"
 
 
-def train(config_path, manifest_path, resume=False):
+def train(config_path, manifest_path, resume=False, checkpoint_every=10):
     import robomimic.utils.train_utils as tu
     import robomimic.utils.torch_utils as torch_utils
     from robomimic.config import config_factory
@@ -68,6 +68,8 @@ def train(config_path, manifest_path, resume=False):
         return subset, None
     tu.load_data_for_training = load
     try:
-        upstream_train(config, torch_utils.get_torch_device(try_to_use_cuda=config.train.cuda), resume=resume)
+        from gap.checkpointing import checkpoint_cadence
+        with checkpoint_cadence(tu, every=checkpoint_every):
+            upstream_train(config, torch_utils.get_torch_device(try_to_use_cuda=config.train.cuda), resume=resume)
     finally:
         tu.load_data_for_training = original

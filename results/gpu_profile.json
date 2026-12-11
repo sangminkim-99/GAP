@@ -1,0 +1,26 @@
+{
+  "0": {
+    "samples": 15,
+    "mean": 48.1,
+    "minimum": 0,
+    "maximum": 62
+  },
+  "1": {
+    "samples": 15,
+    "mean": 53.9,
+    "minimum": 21,
+    "maximum": 59
+  },
+  "2": {
+    "samples": 15,
+    "mean": 43.1,
+    "minimum": 0,
+    "maximum": 56
+  },
+  "3": {
+    "samples": 15,
+    "mean": 51.3,
+    "minimum": 9,
+    "maximum": 63
+  }
+}

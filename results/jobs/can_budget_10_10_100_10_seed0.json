@@ -1,6 +1,10 @@
 {
-  "state": "queued",
+  "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_10_10_100_10_seed0.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_10_10_100_10.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_10_10_100_10_seed0.json",
   "gpu": 0,
-  "task": "can",
-  "budget": "10_10_100_10"
+  "resume": false,
+  "pid": 31066,
+  "started": "2026-12-11T10:51:55.464725+00:00",
+  "state": "running"
 }

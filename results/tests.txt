@@ -1,4 +1,4 @@
-.....                                                                    [100%]
+.......                                                                  [100%]
 =============================== warnings summary ===============================
 tests/test_upstream_dataset.py::test_real_sequence_dataset_returns_only_selected_source_frames
 tests/test_upstream_dataset.py::test_real_sequence_dataset_returns_only_selected_source_frames
@@ -8,4 +8,4 @@ tests/test_upstream_dataset.py::test_real_sequence_dataset_returns_only_selected
     self.create(name, data=value)
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-5 passed, 4 warnings in 1.04s
+7 passed, 4 warnings in 1.15s

@@ -4,7 +4,11 @@
   "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_10_100_10_100_seed0.json",
   "gpu": 3,
   "resume": true,
-  "pid": 64901,
-  "started": "2026-12-11T10:36:06.308127+00:00",
-  "state": "running"
+  "pid": 27333,
+  "started": "2026-12-11T10:50:14.365994+00:00",
+  "state": "completed",
+  "runtime_checkpoint_path": "/tmp/gap-1009/runs/square/square_budget_10_100_10_100_seed0/20261211193030/models/model_epoch_50.pth",
+  "checkpoint_path": "/data2/sangminkim/robotics/GAP/artifacts/checkpoints/square_budget_10_100_10_100_seed0/model_epoch_50.pth",
+  "exit_code": 0,
+  "finished": "2026-12-11T10:51:46.193553+00:00"
 }

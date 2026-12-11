@@ -12,3 +12,5 @@ runs/
 *.log
 !results/can/*.mp4
 !results/square/*.mp4
+artifacts/
+runs_before_nvme_*/

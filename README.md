@@ -129,6 +129,7 @@ Keep cameras, control rate, action parameterization, observation history, and ev
 ```text
 gap/phases.py          Event labels and admissible-window computation
 gap/training.py        Thin source-window filter around official robomimic training
+gap/checkpointing.py   Resume-snapshot cadence; named checkpoints unchanged
 scripts/prepare.py     Reproducible subset manifests, hashes, rejection audit
 scripts/make_configs.py Matched official Diffusion Policy configuration generation
 scripts/train.py       Training entry point with checkpoint resume
@@ -155,3 +156,11 @@ This is an experimental research scaffold. The hypothesis is unproven. See [the 
 - [Universal Manipulation Interface (UMI)](https://umi-gripper.github.io/).
 
 To refresh local artifacts from the running dirac experiment, run `bash scripts/sync_results.sh`. This pulls only result artifacts and generated configs. Re-run `python -m scripts.summarize` on the server for an updated progress snapshot.
+
+## Training I/O
+
+The pinned upstream trainer writes a roughly 1 GB `last.pth` and copies `last_bak.pth` after every epoch, independently of its named-checkpoint schedule. With four jobs and only 100 updates per epoch, this saturated the shared `/data2` disk and left GPUs waiting for writes. GAP now writes resume snapshots at epoch 1, every 10 epochs, and the final epoch (`--checkpoint-every`); named checkpoints keep their configured schedule. This changes persistence only, not policy parameters, loss, batch size, horizons, or update budget. At most nine completed epochs can be lost after an unexpected interruption.
+
+The active dirac `runs/` directory points to private NVMe scratch under `/tmp/gap-<uid>/runs`. Original disk-backed runs are preserved in `runs_before_nvme_<timestamp>/`. On successful training, each worker copies the final named model and config to persistent `artifacts/checkpoints/<experiment>/` before marking the job complete. Evaluation prefers the runtime model and falls back to that archive. Intermediate scratch checkpoints are temporary; final artifacts and audit reports are preserved separately.
+
+`python -m scripts.profile_progress` measures before/after epoch wall time from TensorBoard timestamps; `results/performance_fix.json` records the migration checkpoints. The migration resumes optimizer / scheduler / EMA state, but upstream does not restore all RNG states, so continuation is not bit-exact.

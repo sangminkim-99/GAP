@@ -30,12 +30,15 @@ if __name__ == "__main__":
                 print(f"Training failed: {name}; evaluation skipped", flush=True)
                 pending.remove((task, name)); continue
             if state["state"] != "completed": continue
-            checkpoints = sorted(Path(f"runs/{task}/{name}").glob("*/models/model_epoch_50.pth"))
+            checkpoints = [Path(state[key]) for key in ["runtime_checkpoint_path", "checkpoint_path"]
+                           if state.get(key) and Path(state[key]).is_file()]
+            if not checkpoints:
+                checkpoints = sorted(Path(f"runs/{task}/{name}").glob("*/models/model_epoch_50.pth"))
             if not checkpoints:
                 raise FileNotFoundError(f"No final epoch-50 checkpoint for {name}")
             env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(args.gpu), MUJOCO_GL="egl", OMP_NUM_THREADS="2")
             with (out / f"{name}.log").open("w") as log:
-                code = subprocess.call([sys.executable, "-u", "-m", "scripts.evaluate", "--checkpoint", str(checkpoints[-1]),
+                code = subprocess.call([sys.executable, "-u", "-m", "scripts.evaluate", "--checkpoint", str(checkpoints[0]),
                                         "--out", str(result), "--rollouts", str(args.rollouts)], env=env, stdout=log, stderr=subprocess.STDOUT)
             if code: (out / f"{name}.failed").write_text(str(code))
             pending.remove((task, name)); progress = True
