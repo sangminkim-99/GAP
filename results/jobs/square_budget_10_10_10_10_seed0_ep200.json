@@ -6,5 +6,9 @@
   "resume": false,
   "pid": 58193,
   "started": "2026-12-11T11:13:33.482109+00:00",
-  "state": "running"
+  "state": "completed",
+  "runtime_checkpoint_path": "/tmp/gap-1009/runs/square/square_budget_10_10_10_10_seed0_ep200/20261211201335/models/model_epoch_200.pth",
+  "checkpoint_path": "/data2/sangminkim/robotics/GAP/artifacts/checkpoints/square_budget_10_10_10_10_seed0_ep200/model_epoch_200.pth",
+  "exit_code": 0,
+  "finished": "2026-12-11T11:27:43.100778+00:00"
 }

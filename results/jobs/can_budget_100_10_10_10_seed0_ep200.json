@@ -1,0 +1,12 @@
+{
+  "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_100_10_10_10_seed0_ep200.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_100_10_10_10.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_100_10_10_10_seed0_ep200.json",
+  "gpu": 2,
+  "resume": false,
+  "pid": 26325,
+  "started": "2026-12-11T11:33:18.129910+00:00",
+  "state": "cancelled",
+  "reason": "User switched to official pretrained baseline",
+  "finished": "2026-12-11T11:40:46.759133+00:00"
+}

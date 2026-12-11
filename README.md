@@ -2,6 +2,8 @@
 
 **Do all phases of a manipulation task need the same number of demonstrations?**
 
+Current run: [official Square, 500 epochs](#active-experiment-official-square-500-epochs), intact Full200 versus one phase reduced to 20 demos. Training GPUs 0–3; rollout evaluation GPU4 only. The earlier robomimic sweep was stopped and its checkpoints deleted.
+
 GAP studies whether a policy can retain task success with many demonstrations near **grasping and placement**, and substantially fewer during **reaching and transport**. We first isolate the effect of demonstration allocation in robosuite / robomimic with a fixed Diffusion Policy. Real experiments are planned with a **UMI gripper and Franka Panda arm**. The project is not tied to plug insertion.
 
 > Research hypothesis, not an established result: `(10, 100, 10, 100)` phase demonstrations may achieve success comparable to `(100, 100, 100, 100)` while using fewer demonstrated timesteps. Phase order is always **(reach, grasp, transport, place)**.
@@ -19,7 +21,7 @@ A tuple counts distinct source demonstrations contributing each phase. It does n
 
 The first experiment changes **only admissible training windows**. It uses one ordinary observation-conditioned Diffusion Policy for the complete task, with no phase label supplied at inference. Network architecture, optimizer, action representation, rollout settings, and gradient update budget are matched between conditions. This separates data allocation from the effects of a phase router, planner, or new policy architecture.
 
-The official [robomimic Diffusion Policy implementation](https://robomimic.github.io/docs/tutorials/training_diffusion_policy.html) supplies the policy, U-Net, diffusion scheduler, training loop, checkpoints, and simulator evaluation. GAP adds phase annotation, deterministic subset manifests, a thin sequence-index filter, and visual auditing. We do not copy or reimplement the diffusion network. The original [Diffusion Policy repository](https://github.com/real-stanford/diffusion_policy) is the architectural reference.
+The initial pilot used the official [robomimic Diffusion Policy implementation](https://robomimic.github.io/docs/tutorials/training_diffusion_policy.html) for its policy, U-Net, diffusion scheduler, training loop, checkpoints, and simulator evaluation. The active 500-epoch study uses the original Diffusion Policy repository directly. GAP adds phase annotation, deterministic subset manifests, a thin sequence-index filter, and visual auditing. We do not copy or reimplement the diffusion network. The original [Diffusion Policy repository](https://github.com/real-stanford/diffusion_policy) is the architectural reference.
 
 Initial controlled runs use low-dimensional observations to validate the allocation experiment. The main vision study will use camera observations plus robot proprioception, excluding simulator object state from policy inputs. Low-dimensional pilot results must not be presented as vision-only results. Strict RGB-only observations and wrist-only versus agentview+wrist observations are separate ablations.
 
@@ -54,6 +56,7 @@ The final target is a labeling proxy derived from successful source trajectories
 | Full-100 | 100 | 100 | 100 | 100 | Full-data reference |
 | Interaction-heavy | 10 | 100 | 10 | 100 | Main hypothesis |
 | Motion-heavy | 100 | 10 | 100 | 10 | Reverse allocation control |
+| Reach-heavy | 100 | 10 | 10 | 10 | Isolate additional reaching diversity against Uniform-10 |
 | Transport-heavy | 10 | 10 | 100 | 10 | Transport-only high-diversity control |
 | Uniform-10 | 10 | 10 | 10 | 10 | Low-budget reference |
 | Budget sweep | 5–100 | 5–100 | 5–100 | 5–100 | Per-phase sensitivity curves |
@@ -157,6 +160,34 @@ This is an experimental research scaffold. The hypothesis is unproven. See [the 
 
 To refresh local artifacts from the running dirac experiment, run `bash scripts/sync_results.sh`. This pulls only result artifacts and generated configs. Re-run `python -m scripts.summarize` on the server for an updated progress snapshot.
 
+## Active experiment: official Square, 500 epochs
+
+The current study has five conditions, in `(reach, grasp, transport, place)` order:
+
+| Condition | Source-demo budget | Input treatment |
+|---|---|---|
+| Full200 | `(200,200,200,200)` | All 200 complete original episodes; official dataset class, no phase filter |
+| Reach20 | `(20,200,200,200)` | Restrict reach only |
+| Grasp20 | `(200,20,200,200)` | Restrict grasp only |
+| Transport20 | `(200,200,20,200)` | Restrict transport only |
+| Place20 | `(200,200,200,20)` | Restrict place only |
+
+Model, absolute-action conversion, loss, optimizer and EMA come from the unmodified official Diffusion Policy workspace and released Square-PH CNN config. We use all 200 episodes for training (`val_ratio=0`, unlike the released 2% validation split), batch 256 and seed 42. The intact full-data loader has 28,754 windows, or 113 batches per epoch, giving **56,500 optimizer updates in 500 epochs**. Its loader and shuffle are unchanged. Reduced datasets sample 28,754 windows with replacement each epoch, giving the same 113 batches and final partial-batch size. Epochs and the cosine schedule therefore cover equal updates across conditions.
+
+Only reduced conditions use `gap.official_dataset.PhaseReplayDataset`. Boundaries are computed from the original v1.2 observations (`object[:3]` world position), rather than the v1.5 observation ordering. Every raw frame in an official 16-step window must belong to an admitted phase. Original episode-end padding is preserved, and phase boundaries are never padded or stitched. Normalization uses official formulas fitted solely on frames belonging to admitted windows; excluded raw frames do not influence its statistics. `scripts.validate_official500` checks intact baseline loading, exclusion boundaries, normalization isolation, and tensor shapes against the real dataset. The admitted windows are 28,754 / 19,191 / 20,805 / 24,265 / 16,706 in the table's order, and effective phase-demo counts match all requested budgets.
+
+Training uses GPUs **0–3**, with the fifth condition claimed immediately after one finishes. **Rollout evaluation uses GPU4 only.** The upstream training loop is called directly; the wrapper changes data sampling and defers inline rollouts. It explicitly saves the final epoch because upstream periodic saves end at epoch 450 for a 500-epoch run. After training, the final model is archived and independently evaluated using the original runner, DDPM100, 50 test seeds starting at 100000, and horizon 400. No rollout-based checkpoint selection is used for this pilot. `results/official500_plan.json` and `results/official500_jobs/` record the bounded queue and its status.
+
+The released pretrained `train_0` best model separately achieved **96% (48/50)** in our official-runner evaluation. Its published selection score is 1.000; these are distinct evaluations. This validates the new environment, and is separate from the fresh 500-epoch Full200 comparison.
+
+## Active baseline: official pretrained Square policy
+
+The user stopped the GAP pilot sweep and requested the official pretrained baseline. All project-owned legacy training/evaluation workers were stopped; 114 legacy checkpoints (111.48 GiB) were deleted on dirac. Source datasets, code, result JSON and videos remain. `results/legacy_cleanup.json` records the cleanup. The queued 200-demo retraining job was cancelled before training. Earlier queue descriptions below are historical, not running work.
+
+The active baseline uses the unmodified [official Diffusion Policy code](https://github.com/real-stanford/diffusion_policy) and the published Square-PH CNN `train_0` best checkpoint, `epoch=1750-test_mean_score=1.000.ckpt`. The filename's 1.000 is a published selection score, not our measured result. Original evaluation uses the checkpoint's absolute actions, stored normalizer and DDPM-100 scheduler, 50 test initializations starting at seed 100000, and horizon 400. This replaces the GAP wrapper's delta-action/DDIM10 evaluation for the official baseline. Training is unnecessary for this checkpoint baseline. From the GAP root on dirac, run `.venv-official/bin/python -m scripts.evaluate_official --gpu 4` after installing the official dependencies and placing the original `low_dim_abs.hdf5` under `vendor/diffusion_policy/data/robomimic/datasets/square/ph/`. The wrapper calls upstream `eval.py` without policy or runner overrides; results and sample videos go to `results/official/square_ph_cnn_train0/`.
+
+The released training config specifies the 200-episode PH source dataset, batch 256, and 5,000 epochs; the public training log ends at zero-based global step 549999 (550,000 updates). Best-checkpoint selection at epoch 1750 differs from the final model at epoch 4999. Files and source URLs are recorded in `results/reference/square_ph_cnn/`. The public metrics use their own checkpoint aggregation criteria; do not equate the best and final models.
+
 ## Training I/O
 
 The pinned upstream trainer writes a roughly 1 GB `last.pth` and copies `last_bak.pth` after every epoch, independently of its named-checkpoint schedule. With four jobs and only 100 updates per epoch, this saturated the shared `/data2` disk and left GPUs waiting for writes. GAP now writes resume snapshots at epoch 1, every 10 epochs, and the final epoch (`--checkpoint-every`); named checkpoints keep their configured schedule. This changes persistence only, not policy parameters, loss, batch size, horizons, or update budget. At most nine completed epochs can be lost after an unexpected interruption.
@@ -180,3 +211,13 @@ All current checkpoint evaluations use **DDIM with 10 inference steps and eta=0*
 Previous DDPM-100 results, including completed and partial evaluations, are retained in `results/evaluation_ddpm100/`. They must not be mixed with the DDIM-10 comparison in `results/evaluation/`. All 18 pilot/convergence checkpoints are reevaluated under the unified protocol from `results/evaluation_plan.json`.
 
 EGL's device ordering differs from CUDA ordering on dirac. `gap/rendering.py` queries `EGL_CUDA_DEVICE_NV` to map the physical GPU before launching a worker, so inference and sample-video rendering remain on the same GPU. This avoids accidentally occupying GPU 7 for graphics when inference uses GPU 4.
+
+## Reach-only allocation
+
+Reach-heavy `(100,10,10,10)` was added for both Can and Square at 20,000 updates, seed 0. The original source pool, phase boundaries, and exact 10 demo IDs for grasp/transport/place match Uniform-10; only reach expands to 100 demos. Its retained windows are 3,689 (Can) and 4,594 (Square), and 100 reach demos contribute usable targets in both tasks. These are not frame-matched comparisons. `scripts.add_reach` validates the selections and identical non-name policy configs, appends the jobs under the shared queue lock, and schedules their DDIM10 evaluations after the current evaluation workers finish. `results/reach_plan.json` records the two jobs.
+
+For context, the original Diffusion Policy paper uses a 200-demo Square-PH dataset (Square-MH has 300). Its CNN policy reports Square-PH state success 100% / 93% and visual success 98% / 92% for best-checkpoint / checkpoint selection as defined by the paper, averaged over three training seeds and 50 initial conditions each. [Paper, Tables 1–3](https://arxiv.org/html/2303.04137v5). Our current 100-demo, short-update, single-seed, low-dimensional runs with 20 evaluations and DDIM10 are allocation experiments, not a reproduction of those published scores. A low full-data reference must be resolved before claiming phase-data efficiency.
+
+## Official training time estimate
+
+A short RTX 3090 benchmark of the official checkpoint model and optimizer at batch 256 measured 0.0413 seconds per update over 20 timed updates after 3 warm-up updates. This uses synthetic GPU-resident data and excludes loading, EMA, saving and rollout evaluation. Pure optimizer work for 550,000 updates projects to 6.31 hours; an initial planning estimate for training with overhead is 8–12 hours, with intermediate rollout evaluation additional. This is an estimate, not a completed training measurement. See `results/official_training_speed.json`.

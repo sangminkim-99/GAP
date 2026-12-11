@@ -17,3 +17,6 @@ runs_before_nvme_*/
 results/*.lock
 results/evaluation/*.lock
 results/evaluation/*.tmp
+
+.venv-official/
+*.ckpt

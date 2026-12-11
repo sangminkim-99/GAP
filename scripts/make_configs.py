@@ -14,12 +14,15 @@ def main():
     ap.add_argument("--rgb", action="store_true")
     ap.add_argument("--rollouts", type=int, default=50)
     ap.add_argument("--tag", default="")
+    ap.add_argument("--budgets", nargs="+", help="Only these budget tuples, joined with underscores")
     args = ap.parse_args()
     import robomimic
     template = Path(robomimic.__file__).parent / "exps/templates/diffusion_policy.json"
     out = Path(args.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
     for manifest in sorted(Path(args.manifests).glob("budget_*.json")):
+        if args.budgets and manifest.stem.removeprefix("budget_") not in args.budgets:
+            continue
         m = json.loads(manifest.read_text())
         for seed in args.seeds:
             cfg = json.loads(template.read_text())

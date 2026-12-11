@@ -70,5 +70,23 @@
   {
     "name": "square_budget_10_10_10_10_seed0_ep200",
     "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_10_10_10_10_seed0_ep200.json"
+  },
+  {
+    "name": "can_budget_100_10_10_10_seed0_ep200",
+    "config": "/data2/sangminkim/robotics/GAP/configs/can/can_budget_100_10_10_10_seed0_ep200.json",
+    "manifest": "/data2/sangminkim/robotics/GAP/data/can/manifests/budget_100_10_10_10.json",
+    "status": "/data2/sangminkim/robotics/GAP/results/jobs/can_budget_100_10_10_10_seed0_ep200.json"
+  },
+  {
+    "name": "square_budget_100_10_10_10_seed0_ep200",
+    "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_100_10_10_10_seed0_ep200.json",
+    "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_100_10_10_10.json",
+    "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_100_10_10_10_seed0_ep200.json"
+  },
+  {
+    "name": "square_budget_200_200_200_200_seed0_updates550000",
+    "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_200_200_200_200_seed0_updates550000.json",
+    "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests_full200/budget_200_200_200_200.json",
+    "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_200_200_200_200_seed0_updates550000.json"
   }
 ]

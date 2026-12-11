@@ -15,7 +15,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--pool", type=int, default=100)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--budgets", nargs="+", default=["100,100,100,100", "10,100,10,100", "100,10,100,10", "10,10,10,10", "10,10,100,10"])
+    ap.add_argument("--budgets", nargs="+", default=["100,100,100,100", "10,100,10,100", "100,10,100,10", "10,10,10,10", "10,10,100,10", "100,10,10,10"])
     ap.add_argument("--object-pos-start", type=int, default=7, help="v1.5 Can/Square world XYZ offset; verify for other versions")
     ap.add_argument("--target-radius", type=float, default=0.06)
     args = ap.parse_args()

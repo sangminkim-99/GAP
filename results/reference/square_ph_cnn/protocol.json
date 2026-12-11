@@ -1,0 +1,26 @@
+{
+  "config_url": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/square_ph/diffusion_policy_cnn/config.yaml",
+  "log_url": "https://diffusion-policy.cs.columbia.edu/data/experiments/low_dim/square_ph/diffusion_policy_cnn/train_0/logs.json.txt",
+  "first_record": {
+    "train_loss": 1.1518102884292603,
+    "global_step": 0,
+    "epoch": 0,
+    "lr": 2.0000000000000002e-07
+  },
+  "last_record": {
+    "train_loss": 8.590241747945336e-05,
+    "global_step": 549999,
+    "epoch": 4999,
+    "lr": 0.0,
+    "val_loss": 0.10838422924280167
+  },
+  "optimizer_updates": 550000,
+  "epochs": 5000,
+  "updates_per_epoch": 110,
+  "batch_size": 256,
+  "remaining_differences": [
+    "GAP delta actions versus original absolute actions",
+    "GAP no padding or validation split",
+    "DDIM10 / 20 rollout seeds / single training seed / final checkpoint"
+  ]
+}

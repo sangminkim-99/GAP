@@ -1,0 +1,72 @@
+[
+  {
+    "name": "square_full200",
+    "budget": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_full200.yaml",
+    "out": "/tmp/gap-1009/official500/square_full200",
+    "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_full200/latest.ckpt",
+    "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_full200",
+    "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_full200.json"
+  },
+  {
+    "name": "square_reach20",
+    "budget": [
+      20,
+      200,
+      200,
+      200
+    ],
+    "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_reach20.yaml",
+    "out": "/tmp/gap-1009/official500/square_reach20",
+    "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_reach20/latest.ckpt",
+    "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_reach20",
+    "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_reach20.json"
+  },
+  {
+    "name": "square_grasp20",
+    "budget": [
+      200,
+      20,
+      200,
+      200
+    ],
+    "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_grasp20.yaml",
+    "out": "/tmp/gap-1009/official500/square_grasp20",
+    "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_grasp20/latest.ckpt",
+    "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_grasp20",
+    "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_grasp20.json"
+  },
+  {
+    "name": "square_transport20",
+    "budget": [
+      200,
+      200,
+      20,
+      200
+    ],
+    "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_transport20.yaml",
+    "out": "/tmp/gap-1009/official500/square_transport20",
+    "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_transport20/latest.ckpt",
+    "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_transport20",
+    "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_transport20.json"
+  },
+  {
+    "name": "square_place20",
+    "budget": [
+      200,
+      200,
+      200,
+      20
+    ],
+    "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_place20.yaml",
+    "out": "/tmp/gap-1009/official500/square_place20",
+    "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_place20/latest.ckpt",
+    "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_place20",
+    "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_place20.json"
+  }
+]

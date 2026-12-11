@@ -1,0 +1,12 @@
+{
+  "config": "/data2/sangminkim/robotics/GAP/configs/square/square_budget_100_10_10_10_seed0_ep200.json",
+  "manifest": "/data2/sangminkim/robotics/GAP/data/square/manifests/budget_100_10_10_10.json",
+  "status": "/data2/sangminkim/robotics/GAP/results/jobs/square_budget_100_10_10_10_seed0_ep200.json",
+  "gpu": 0,
+  "resume": false,
+  "pid": 26326,
+  "started": "2026-12-11T11:33:18.133744+00:00",
+  "state": "cancelled",
+  "reason": "User switched to official pretrained baseline",
+  "finished": "2026-12-11T11:40:46.760029+00:00"
+}

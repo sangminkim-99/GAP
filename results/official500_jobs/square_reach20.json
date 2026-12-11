@@ -1,0 +1,18 @@
+{
+  "state": "running",
+  "evaluation_state": "queued",
+  "name": "square_reach20",
+  "budget": [
+    20,
+    200,
+    200,
+    200
+  ],
+  "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_reach20.yaml",
+  "out": "/tmp/gap-1009/official500/square_reach20",
+  "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_reach20/latest.ckpt",
+  "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_reach20",
+  "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_reach20.json",
+  "gpu": 3,
+  "started": "2026-12-11T11:54:19.196121+00:00"
+}

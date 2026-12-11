@@ -1,0 +1,55 @@
+{
+  "sampler": {
+    "type": "DDIM",
+    "num_inference_timesteps": 10,
+    "num_train_timesteps": 100,
+    "beta_schedule": "squaredcos_cap_v2",
+    "prediction_type": "epsilon",
+    "eta": 0.0,
+    "timesteps": [
+      90,
+      80,
+      70,
+      60,
+      50,
+      40,
+      30,
+      20,
+      10,
+      0
+    ]
+  },
+  "checkpoint": "/tmp/gap-1009/runs/square/square_budget_10_10_10_10_seed0_ep200/20261211201335/models/model_epoch_200.pth",
+  "completed_rollouts": 3,
+  "planned_rollouts": 20,
+  "episodes": [
+    {
+      "seed": 100000,
+      "initial_state_sha256": "4a6010431ad3091fcb182a8e4de4d2f394bea4d651187c0f51f6348615569954",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 12.027789638377726,
+      "video_path": "/data2/sangminkim/robotics/GAP/results/evaluation/videos/square_budget_10_10_10_10_seed0_ep200_seed100000.mp4"
+    },
+    {
+      "seed": 100001,
+      "initial_state_sha256": "26d2a711b61043c79d1cf767f5c744e0980b36cccb49971b67eb920e9d95aa14",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 10.942941088229418,
+      "video_path": "/data2/sangminkim/robotics/GAP/results/evaluation/videos/square_budget_10_10_10_10_seed0_ep200_seed100001.mp4"
+    },
+    {
+      "seed": 100002,
+      "initial_state_sha256": "1ac5541c91c310a4cef2ce0851490cda325c16a14211afc775fd46903d11f46a",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 9.550974607467651
+    }
+  ],
+  "success_rate": 0.0,
+  "complete": false
+}

@@ -11,9 +11,42 @@ def main():
     lines = ["# Experiment status", "", f"Snapshot: {datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat()} (Asia/Seoul).", "",
              "Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.", "",
              "Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. Pilot: 50 epochs × 100 updates. Convergence follow-up: 200 epochs × 100 updates. Batch size 64. Unified DDIM sampler (10 denoising steps); previous DDPM-100 evaluations are archived separately.", "",
-             "Training GPUs: 0–3. Evaluation GPUs: 4–5. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.", "",
+             "Historical sweep (stopped): training GPUs 0–3, evaluation GPUs 4–5. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy and reach-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.", "",
              "## Dataset allocation", "", "| Task | Budget (reach, grasp, transport, place) | Retained frames | Windows | Eligible / rejected |", "|---|---|---:|---:|---:|"]
     allocations = []
+    if (result_dir / "legacy_cleanup.json").exists():
+        lines[4:4] = ["**Legacy sweep stopped at the user's request. Its checkpoints were deleted; the active baseline uses an official pretrained Square-PH checkpoint. The tables below preserve historical results.**", ""]
+    if (result_dir / "official_baseline.json").exists():
+        official = json.loads((result_dir / "official_baseline.json").read_text())
+        score = official.get("metrics", {}).get("test/mean_score")
+        lines[4:4] = [f"Official pretrained Square baseline: **{official['state']}**; DDPM100, 50 test episodes. "
+                      + (f"Measured success: {score:.1%}. " if score is not None else "Measured success pending. ")
+                      + "[Provenance and status](official_baseline.json). Published checkpoint selection score 1.000 is separate from this evaluation.", ""]
+    official_rows = []
+    for path in sorted(result_dir.glob('official500_jobs/*.json')):
+        if path.name.endswith('.windows.json'):
+            continue
+        state = json.loads(path.read_text())
+        updates = state.get('updates', 0)
+        log = Path(state['out']) / 'logs.json.txt'
+        if log.exists():
+            with log.open('rb') as stream:
+                stream.seek(max(0, log.stat().st_size - 32768))
+                for line in reversed(stream.read().decode(errors='replace').splitlines()):
+                    try:
+                        record = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    updates = int(record['global_step']) + 1
+                    break
+        score = state.get('metrics', {}).get('test/mean_score')
+        official_rows.append(f"| {state['name']} | {tuple(state['budget'])} | {state['state']} | {updates}/56500 | {state['evaluation_state']} | {score:.1%} |" if score is not None else
+                             f"| {state['name']} | {tuple(state['budget'])} | {state['state']} | {updates}/56500 | {state['evaluation_state']} | pending |")
+    if official_rows:
+        lines[4:4] = ['## Active official Square study', '',
+                      'Full200 uses the unmodified official dataset loader on all 200 intact episodes. Only the four reduced conditions filter phase windows. Every condition uses 500 epochs, 113 updates per epoch, batch 256, absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.', '',
+                      '| Condition | Budget (reach, grasp, transport, place) | Training | Updates | Evaluation | Success |',
+                      '|---|---|---|---:|---|---:|'] + official_rows + ['']
     for p in sorted(Path("data").glob("*/manifests/budget_*.json")):
         m = json.loads(p.read_text()); task = p.parts[1]
         frames = sum(m["selected_frames"].values())
@@ -31,7 +64,7 @@ def main():
         evaluation = json.loads(e.read_text()) if e.exists() else None
         n = evaluation["completed_rollouts"] if evaluation else 0
         successes = sum(int(x["Success_Rate"]) for x in evaluation["episodes"]) if evaluation else 0
-        success = f"{evaluation['success_rate']:.1%} ({successes}/{n})" if evaluation and evaluation.get("complete") else f"in progress ({successes}/{n})" if n else "pending"
+        success = f"{evaluation['success_rate']:.1%} ({successes}/{n})" if evaluation and evaluation.get("complete") else f"stopped partial ({successes}/{n})" if n and (result_dir / "legacy_cleanup.json").exists() else f"in progress ({successes}/{n})" if n else "cancelled" if s['state'] == 'cancelled' else "pending"
         cfg = json.loads(Path(s["config"]).read_text()) if s.get("config") else None
         total = cfg["train"]["num_epochs"] if cfg else 50
         lines.append(f"| {name} | {s['state']} | {epochs[-1] if epochs else '0'}/{total} | {n} | {success} |")

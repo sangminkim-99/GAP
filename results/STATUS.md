@@ -1,12 +1,28 @@
 # Experiment status
 
-Snapshot: 2026-12-11T20:23:16.989614+09:00 (Asia/Seoul).
+Snapshot: 2026-12-11T20:57:28.114029+09:00 (Asia/Seoul).
+
+## Active official Square study
+
+Full200 uses the unmodified official dataset loader on all 200 intact episodes. Only the four reduced conditions filter phase windows. Every condition uses 500 epochs, 113 updates per epoch, batch 256, absolute actions and official normalization formulas; reduced-condition normalization sees admitted frames only. Rollouts run separately on GPU4 only, with DDPM100, 50 paired test seeds and horizon 400.
+
+| Condition | Budget (reach, grasp, transport, place) | Training | Updates | Evaluation | Success |
+|---|---|---|---:|---|---:|
+| square_full200 | (200, 200, 200, 200) | running | 4139/56500 | queued | pending |
+| square_grasp20 | (200, 20, 200, 200) | running | 4090/56500 | queued | pending |
+| square_place20 | (200, 200, 200, 20) | queued | 0/56500 | queued | pending |
+| square_reach20 | (20, 200, 200, 200) | running | 4161/56500 | queued | pending |
+| square_transport20 | (200, 200, 20, 200) | running | 4104/56500 | queued | pending |
+
+Official pretrained Square baseline: **completed**; DDPM100, 50 test episodes. Measured success: 96.0%. [Provenance and status](official_baseline.json). Published checkpoint selection score 1.000 is separate from this evaluation.
+
+**Legacy sweep stopped at the user's request. Its checkpoints were deleted; the active baseline uses an official pretrained Square-PH checkpoint. The tables below preserve historical results.**
 
 Low-dimensional pilot; not a vision-only result or a demonstration of reduced operator time.
 
 Official robomimic commit: `d309eaecc18acf4152a830a895a6984b8ac71b05`. Simulator: robosuite 1.5.1, MuJoCo 3.2.3. PyTorch 2.0.0+cu118. Selection seed=0; optimization seed=0. Pilot: 50 epochs × 100 updates. Convergence follow-up: 200 epochs × 100 updates. Batch size 64. Unified DDIM sampler (10 denoising steps); previous DDPM-100 evaluations are archived separately.
 
-Training GPUs: 0–3. Evaluation GPUs: 4–5. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.
+Historical sweep (stopped): training GPUs 0–3, evaluation GPUs 4–5. Pilot: Full-100, interaction-heavy, transport-heavy, Uniform-10. Convergence follow-up also adds motion-heavy and reach-heavy. Separate evaluation uses 20 paired reset seeds (100000–100019), horizon 400. This is a small pilot; report uncertainty and multiple seeds before drawing conclusions.
 
 ## Dataset allocation
 
@@ -14,11 +30,13 @@ Training GPUs: 0–3. Evaluation GPUs: 4–5. Pilot: Full-100, interaction-heavy
 |---|---|---:|---:|---:|
 | can | (100, 100, 100, 100) | 11599 | 9999 | 200 / 0 |
 | can | (100, 10, 100, 10) | 7738 | 4699 | 200 / 0 |
+| can | (100, 10, 10, 10) | 5289 | 3689 | 200 / 0 |
 | can | (10, 100, 10, 100) | 4986 | 1955 | 200 / 0 |
 | can | (10, 10, 100, 10) | 3574 | 1975 | 200 / 0 |
 | can | (10, 10, 10, 10) | 1125 | 965 | 200 / 0 |
 | square | (100, 100, 100, 100) | 15091 | 13491 | 200 / 0 |
 | square | (100, 10, 100, 10) | 7078 | 4623 | 200 / 0 |
+| square | (100, 10, 10, 10) | 6194 | 4594 | 200 / 0 |
 | square | (10, 100, 10, 100) | 9464 | 6424 | 200 / 0 |
 | square | (10, 10, 100, 10) | 2335 | 1320 | 200 / 0 |
 | square | (10, 10, 10, 10) | 1451 | 1291 | 200 / 0 |
@@ -30,23 +48,26 @@ Supported-demo counts and usable action-target frame counts per phase are includ
 | Job | State | Last logged epoch | Evaluated episodes | Success |
 |---|---|---:|---:|---:|
 | can_budget_100_100_100_100_seed0 | completed | 50/50 | 20 | 25.0% (5/20) |
-| can_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 0 | pending |
-| can_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
+| can_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 20 | 50.0% (10/20) |
+| can_budget_100_10_100_10_seed0_ep200 | cancelled | 188/200 | 0 | cancelled |
+| can_budget_100_10_10_10_seed0_ep200 | cancelled | 104/200 | 0 | cancelled |
 | can_budget_10_100_10_100_seed0 | completed | 50/50 | 20 | 5.0% (1/20) |
-| can_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 0 | pending |
-| can_budget_10_10_100_10_seed0 | completed | 50/50 | 14 | in progress (0/14) |
-| can_budget_10_10_100_10_seed0_ep200 | running | 135/200 | 0 | pending |
-| can_budget_10_10_10_10_seed0 | completed | 50/50 | 15 | in progress (3/15) |
-| can_budget_10_10_10_10_seed0_ep200 | running | 141/200 | 0 | pending |
-| square_budget_100_100_100_100_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 0 | pending |
-| square_budget_100_10_100_10_seed0_ep200 | queued | 0/200 | 0 | pending |
-| square_budget_10_100_10_100_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 0 | pending |
-| square_budget_10_10_100_10_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_10_10_100_10_seed0_ep200 | running | 136/200 | 0 | pending |
-| square_budget_10_10_10_10_seed0 | completed | 50/50 | 0 | pending |
-| square_budget_10_10_10_10_seed0_ep200 | running | 137/200 | 0 | pending |
+| can_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 20 | 15.0% (3/20) |
+| can_budget_10_10_100_10_seed0 | completed | 50/50 | 20 | 0.0% (0/20) |
+| can_budget_10_10_100_10_seed0_ep200 | completed | 200/200 | 20 | 10.0% (2/20) |
+| can_budget_10_10_10_10_seed0 | completed | 50/50 | 20 | 15.0% (3/20) |
+| can_budget_10_10_10_10_seed0_ep200 | completed | 200/200 | 20 | 5.0% (1/20) |
+| square_budget_100_100_100_100_seed0 | completed | 50/50 | 20 | 15.0% (3/20) |
+| square_budget_100_100_100_100_seed0_ep200 | completed | 200/200 | 20 | 45.0% (9/20) |
+| square_budget_100_10_100_10_seed0_ep200 | cancelled | 185/200 | 0 | cancelled |
+| square_budget_100_10_10_10_seed0_ep200 | cancelled | 106/200 | 0 | cancelled |
+| square_budget_10_100_10_100_seed0 | completed | 50/50 | 20 | 10.0% (2/20) |
+| square_budget_10_100_10_100_seed0_ep200 | completed | 200/200 | 20 | 0.0% (0/20) |
+| square_budget_10_10_100_10_seed0 | completed | 50/50 | 20 | 5.0% (1/20) |
+| square_budget_10_10_100_10_seed0_ep200 | completed | 200/200 | 13 | stopped partial (0/13) |
+| square_budget_10_10_10_10_seed0 | completed | 50/50 | 20 | 10.0% (2/20) |
+| square_budget_10_10_10_10_seed0_ep200 | completed | 200/200 | 3 | stopped partial (0/3) |
+| square_budget_200_200_200_200_seed0_updates550000 | cancelled | 0/5500 | 0 | cancelled |
 
 ## Interpretation
 

@@ -20,7 +20,7 @@
     ]
   },
   "checkpoint": "/tmp/gap-1009/runs/can/can_budget_10_10_10_10_seed0/20261211195156/models/model_epoch_50.pth",
-  "completed_rollouts": 15,
+  "completed_rollouts": 20,
   "planned_rollouts": 20,
   "episodes": [
     {
@@ -144,8 +144,48 @@
       "Horizon": 400,
       "Success_Rate": 0.0,
       "elapsed_seconds": 8.795176551677287
+    },
+    {
+      "seed": 100015,
+      "initial_state_sha256": "e1257d73251db672a89639f45fe7ba80d170f307082a2273799e231e7fae851a",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.773113067261875
+    },
+    {
+      "seed": 100016,
+      "initial_state_sha256": "d0071d5886495bb2c0662274ec71d804b039f788c1ce72fc6cdd0a9f21447292",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.66137847211212
+    },
+    {
+      "seed": 100017,
+      "initial_state_sha256": "ebfdd77343fb2af41dc2ce9f604dffd9ce43adab5ef1519d1daba278175e0c08",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.66839624196291
+    },
+    {
+      "seed": 100018,
+      "initial_state_sha256": "655481198d24919dcfe7e4c72e7d5cca062768744c19e6bc49fd767e56b45c9e",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 9.132744163274765
+    },
+    {
+      "seed": 100019,
+      "initial_state_sha256": "4c8d9aaf7d1cc7629df7933e303bc5bb541262ea6c5abef64edcccce481d2a1f",
+      "Return": 0.0,
+      "Horizon": 400,
+      "Success_Rate": 0.0,
+      "elapsed_seconds": 8.737967020832002
     }
   ],
-  "success_rate": 0.2,
-  "complete": false
+  "success_rate": 0.15,
+  "complete": true
 }

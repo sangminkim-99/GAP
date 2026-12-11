@@ -1,0 +1,16 @@
+{
+  "state": "queued",
+  "evaluation_state": "queued",
+  "name": "square_place20",
+  "budget": [
+    200,
+    200,
+    200,
+    20
+  ],
+  "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_place20.yaml",
+  "out": "/tmp/gap-1009/official500/square_place20",
+  "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_place20/latest.ckpt",
+  "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_place20",
+  "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_place20.json"
+}

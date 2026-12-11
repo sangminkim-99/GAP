@@ -1,0 +1,18 @@
+{
+  "state": "running",
+  "evaluation_state": "queued",
+  "name": "square_full200",
+  "budget": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "config": "/data2/sangminkim/robotics/GAP/configs/official500/square_full200.yaml",
+  "out": "/tmp/gap-1009/official500/square_full200",
+  "checkpoint": "/data2/sangminkim/robotics/GAP/artifacts/official500/square_full200/latest.ckpt",
+  "evaluation_out": "/data2/sangminkim/robotics/GAP/results/official500/square_full200",
+  "status": "/data2/sangminkim/robotics/GAP/results/official500_jobs/square_full200.json",
+  "gpu": 0,
+  "started": "2026-12-11T11:54:19.195095+00:00"
+}
