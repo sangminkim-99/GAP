@@ -1,6 +1,6 @@
 # Experiment status
 
-Snapshot: 2026-12-11T21:11:28.364173+09:00 (Asia/Seoul).
+Snapshot: 2026-12-12T00:38:32.725137+09:00 (Asia/Seoul).
 
 ## Active official Square / Can factorial study
 
@@ -8,30 +8,30 @@ Full200 uses the unmodified official dataset loader on all 200 intact episodes. 
 
 | Condition | Nominal budget (reach, grasp, transport, place) | Effective demos | Training | Updates | Evaluation | Success |
 |---|---|---|---|---:|---|---:|
-| square_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | running | 23229/56500 | queued | pending |
-| square_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | queued | 0/56500 | queued | pending |
-| square_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | running | 22976/56500 | queued | pending |
-| square_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | running | 23126/56500 | queued | pending |
-| square_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | running | 23404/56500 | queued | pending |
-| square_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | queued | 0/56500 | queued | pending |
-| square_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 39, 20) | queued | 0/56500 | queued | pending |
-| square_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | queued | 0/56500 | queued | pending |
-| square_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | queued | 0/56500 | queued | pending |
-| square_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | queued | 0/56500 | queued | pending |
-| square_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | queued | 0/56500 | queued | pending |
-| square_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | queued | 0/56500 | queued | pending |
-| square_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | queued | 0/56500 | queued | pending |
-| square_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 39, 20) | queued | 0/56500 | queued | pending |
-| square_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | queued | 0/56500 | queued | pending |
-| square_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | queued | 0/56500 | queued | pending |
-| can_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | queued | 0/43000 | queued | pending |
-| can_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | queued | 0/43000 | queued | pending |
-| can_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | queued | 0/43000 | queued | pending |
-| can_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | queued | 0/43000 | queued | pending |
-| can_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | queued | 0/43000 | queued | pending |
-| can_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | queued | 0/43000 | queued | pending |
-| can_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 198, 20) | queued | 0/43000 | queued | pending |
-| can_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | queued | 0/43000 | queued | pending |
+| square_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | completed | 56500/56500 | completed | 98.0% |
+| square_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | completed | 56500/56500 | completed | 68.0% |
+| square_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | completed | 56500/56500 | completed | 88.0% |
+| square_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | completed | 56500/56500 | completed | 68.0% |
+| square_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | completed | 56500/56500 | completed | 84.0% |
+| square_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | completed | 56500/56500 | completed | 68.0% |
+| square_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 39, 20) | completed | 56500/56500 | completed | 72.0% |
+| square_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | completed | 56500/56500 | completed | 76.0% |
+| square_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | completed | 56500/56500 | completed | 58.0% |
+| square_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | completed | 56500/56500 | completed | 72.0% |
+| square_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | completed | 56500/56500 | completed | 70.0% |
+| square_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | completed | 56500/56500 | completed | 74.0% |
+| square_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | completed | 56500/56500 | completed | 62.0% |
+| square_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 39, 20) | completed | 56500/56500 | completed | 68.0% |
+| square_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | completed | 56500/56500 | completed | 70.0% |
+| square_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | completed | 56500/56500 | completed | 64.0% |
+| can_full200 | (200, 200, 200, 200) | (200, 200, 200, 200) | completed | 43000/43000 | completed | 98.0% |
+| can_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | completed | 43000/43000 | completed | 98.0% |
+| can_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | completed | 43000/43000 | completed | 100.0% |
+| can_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | completed | 43000/43000 | completed | 86.0% |
+| can_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | running | 34820/43000 | queued | pending |
+| can_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | running | 34320/43000 | queued | pending |
+| can_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 198, 20) | running | 33903/43000 | queued | pending |
+| can_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | running | 33945/43000 | queued | pending |
 | can_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | queued | 0/43000 | queued | pending |
 | can_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | queued | 0/43000 | queued | pending |
 | can_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | queued | 0/43000 | queued | pending |

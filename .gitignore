@@ -20,3 +20,5 @@ results/evaluation/*.tmp
 
 .venv-official/
 *.ckpt
+
+results/dashboard/

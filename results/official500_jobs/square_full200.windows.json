@@ -1,0 +1,6 @@
+{
+  "dataset_class": "diffusion_policy.dataset.robomimic_replay_lowdim_dataset.RobomimicReplayLowdimDataset",
+  "windows": 28754,
+  "phase_filter": false,
+  "full_episodes": 200
+}

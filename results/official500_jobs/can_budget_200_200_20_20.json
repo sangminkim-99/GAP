@@ -1,5 +1,5 @@
 {
-  "state": "queued",
+  "state": "running",
   "evaluation_state": "queued",
   "name": "can_budget_200_200_20_20",
   "task": "can",
@@ -32,5 +32,7 @@
     "square_budget_20_20_200_20",
     "square_budget_20_20_20_200",
     "square_budget_20_20_20_20"
-  ]
+  ],
+  "gpu": 1,
+  "started": "2026-12-11T15:13:13.709176+00:00"
 }

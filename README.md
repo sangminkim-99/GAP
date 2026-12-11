@@ -225,3 +225,18 @@ A short RTX 3090 benchmark of the official checkpoint model and optimizer at bat
 ## Full-factorial coverage caveat
 
 The 200/20 labels count selected source demonstrations, while actual usable supervision can be lower after the official 16-step window filter. Square `(200,20,200,20)` and `(20,20,200,20)` retain effective transport targets from only **39** demos despite selecting 200; the corresponding Can conditions retain 198. These conditions must not be described as having 200 effective transport demos. `results/STATUS.md`, `summary.json`, and `official500_validation.json` report effective counts alongside nominal budgets. This limitation is preserved and reported rather than changing horizon, loss, padding or model settings within the comparison.
+
+## Local live monitor
+
+Open **http://127.0.0.1:8765** on the local machine. The monitor shows per-condition loss curves, update progress, nominal/effective phase budgets and final evaluation success. Choose Square or Can and select up to eight conditions to overlay. The page refreshes from a local cache; a background collector pulls scalar snapshots from dirac every 60 seconds. Snapshot age and SSH errors are visible, so stale values are not presented as current progress. This monitor does not use W&B.
+
+The monitor is bound to loopback only and serves only `web/monitor/` and its scalar snapshot. It transfers neither datasets nor checkpoints. Completed epochs show average loss; an in-progress epoch shows the most recent batch loss. Released pretrained performance is labeled separately from the fresh 500-epoch full-data baseline.
+
+To start it again when it is not already running:
+
+```bash
+rsync -az scripts/export_dashboard.py dirac.3dv.kr:robotics/GAP/scripts/
+python3 -m scripts.local_monitor --port 8765 --interval 60
+```
+
+`results/dashboard/server.json` records the running local server PID and URL. Runtime cache and server state are excluded from Git. The existing SSH host configuration supplies the dirac username/port; no new credentials are stored.
