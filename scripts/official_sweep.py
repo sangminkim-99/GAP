@@ -49,10 +49,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('mode', choices=['train', 'evaluate'])
     ap.add_argument('--gpu', type=int, required=True)
+    ap.add_argument('--plan', default='results/official500_plan.json')
     ap.add_argument('--after-pid', type=int, help='Start after an existing worker exits; do not interrupt training')
     args = ap.parse_args()
     if args.mode == 'evaluate' and args.gpu != 4:
         raise ValueError('Rollout evaluation is restricted to GPU4 by user request')
+    if args.mode == 'train' and args.gpu not in range(4):
+        raise ValueError('Training is restricted to GPUs 0–3')
     root = Path.cwd().resolve()
     if args.after_pid:
         import psutil
@@ -72,7 +75,7 @@ def main():
     with open(f'/tmp/gap-gpu-{args.gpu}.lock', 'a') as gpu_lock:
         fcntl.flock(gpu_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         while True:
-            jobs = json.loads((root / 'results/official500_plan.json').read_text())
+            jobs = json.loads((root / args.plan).read_text())
             memory = int(subprocess.check_output(['nvidia-smi', '-i', str(args.gpu),
                          '--query-gpu=memory.used', '--format=csv,noheader,nounits'], text=True).strip())
             if memory > 500:

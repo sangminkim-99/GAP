@@ -240,3 +240,12 @@ python3 -m scripts.local_monitor --port 8765 --interval 60
 ```
 
 `results/dashboard/server.json` records the running local server PID and URL. Runtime cache and server state are excluded from Git. The existing SSH host configuration supplies the dirac username/port; no new credentials are stored.
+# Point-encoder extension — implementation in progress
+
+The next Square pilot adds an ordered sparse 3D-point encoder before the existing official Diffusion Policy U-Net. The official diffusion objective, absolute-action outputs, optimizer and EMA remain in place. [ATK](https://arxiv.org/html/2506.13867v1) motivates task-relevant keypoint inputs; this extension does **not** reproduce ATK's learned selection mask or visual tracking pipeline.
+
+Current implementation: `gap/point_policy.py`, `gap/point_geometry.py`, `gap/point_dataset.py`, `gap/point_runner.py`, and `scripts/prepare_point_bridges.py`. At this checkpoint these modules have passed Python syntax compilation only; runtime tests, experiment configuration, and training launch are still pending. There are no new point-policy success results yet.
+
+The first stage uses simulator-pose-derived virtual 3D anchors, not detected visual points. It compares full 200-demo training with reduced reach/transport supervision and endpoint-generated transport. Synthetic observation/action pairs preserve the grasp's rigid attachment, use only admitted grasp/place boundaries, and exclude the discarded transport interior. Bridges with incompatible attachment at the destination are rejected. The initial generator pairs contact endpoints from the **same** source demonstration; independently collected or cross-demonstration composition is a later experiment. Generated paths are geometric proposals, not yet certified as collision-free or verified by simulator replay. A source-code HTML preview is generated alongside each synthetic dataset.
+
+---
