@@ -1,6 +1,6 @@
 # Experiment status
 
-Snapshot: 2026-12-12T00:38:32.725137+09:00 (Asia/Seoul).
+Snapshot: 2026-12-12T21:37:38.306208+09:00 (Asia/Seoul).
 
 ## Active official Square / Can factorial study
 
@@ -28,18 +28,18 @@ Full200 uses the unmodified official dataset loader on all 200 intact episodes. 
 | can_place20 | (200, 200, 200, 20) | (200, 200, 200, 20) | completed | 43000/43000 | completed | 98.0% |
 | can_transport20 | (200, 200, 20, 200) | (200, 200, 20, 200) | completed | 43000/43000 | completed | 100.0% |
 | can_grasp20 | (200, 20, 200, 200) | (200, 20, 200, 200) | completed | 43000/43000 | completed | 86.0% |
-| can_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | running | 34820/43000 | queued | pending |
-| can_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | running | 34320/43000 | queued | pending |
-| can_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 198, 20) | running | 33903/43000 | queued | pending |
-| can_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | running | 33945/43000 | queued | pending |
-| can_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | queued | 0/43000 | queued | pending |
-| can_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | queued | 0/43000 | queued | pending |
-| can_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | queued | 0/43000 | queued | pending |
-| can_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | queued | 0/43000 | queued | pending |
-| can_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | queued | 0/43000 | queued | pending |
-| can_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 198, 20) | queued | 0/43000 | queued | pending |
-| can_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | queued | 0/43000 | queued | pending |
-| can_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | queued | 0/43000 | queued | pending |
+| can_reach20 | (20, 200, 200, 200) | (20, 200, 200, 200) | completed | 43000/43000 | completed | 94.0% |
+| can_budget_200_200_20_20 | (200, 200, 20, 20) | (200, 200, 20, 20) | completed | 43000/43000 | completed | 98.0% |
+| can_budget_200_20_200_20 | (200, 20, 200, 20) | (200, 20, 198, 20) | completed | 43000/43000 | completed | 90.0% |
+| can_budget_200_20_20_200 | (200, 20, 20, 200) | (200, 20, 20, 200) | completed | 43000/43000 | completed | 88.0% |
+| can_budget_20_200_200_20 | (20, 200, 200, 20) | (20, 200, 200, 20) | completed | 43000/43000 | completed | 92.0% |
+| can_budget_20_200_20_200 | (20, 200, 20, 200) | (20, 200, 20, 200) | completed | 43000/43000 | completed | 94.0% |
+| can_budget_20_20_200_200 | (20, 20, 200, 200) | (20, 20, 200, 200) | completed | 43000/43000 | completed | 72.0% |
+| can_budget_200_20_20_20 | (200, 20, 20, 20) | (200, 20, 20, 20) | completed | 43000/43000 | completed | 88.0% |
+| can_budget_20_200_20_20 | (20, 200, 20, 20) | (20, 200, 20, 20) | completed | 43000/43000 | completed | 98.0% |
+| can_budget_20_20_200_20 | (20, 20, 200, 20) | (20, 20, 198, 20) | completed | 43000/43000 | completed | 74.0% |
+| can_budget_20_20_20_200 | (20, 20, 20, 200) | (20, 20, 20, 200) | completed | 43000/43000 | completed | 68.0% |
+| can_budget_20_20_20_20 | (20, 20, 20, 20) | (20, 20, 20, 20) | completed | 43000/43000 | completed | 66.0% |
 
 Official pretrained Square baseline: **completed**; DDPM100, 50 test episodes. Measured success: 96.0%. [Provenance and status](official_baseline.json). Published checkpoint selection score 1.000 is separate from this evaluation.
 

@@ -1,0 +1,25 @@
+{
+  "budget": [
+    200,
+    20,
+    20,
+    200
+  ],
+  "windows": 9732,
+  "official_unfiltered_windows": 21807,
+  "supported_demos": {
+    "reach": 200,
+    "grasp": 20,
+    "transport": 20,
+    "place": 200
+  },
+  "usable_frames": {
+    "reach": 9006,
+    "grasp": 466,
+    "transport": 534,
+    "place": 3826
+  },
+  "normalizer_frames": 13832,
+  "normalization": "official formulas fitted on admitted frames only",
+  "padding": "official episode-end padding; never pad a phase boundary"
+}
